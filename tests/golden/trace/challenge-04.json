@@ -1,0 +1,307 @@
+{
+  "format": "trace/1",
+  "source": "ru",
+  "text": "привет друг еду к тебе из москвы в сеул везу книгу и чай",
+  "ciphertext": "ghbdtnlheutlernt,tbpvjcrdsdctekdtperybuebcha2",
+  "leak": [
+    1,
+    56
+  ],
+  "residualBytes": 1,
+  "segments": [
+    {
+      "language": "ru",
+      "layout": "ru_jcuken",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "привет",
+          "chain": [],
+          "units": [
+            {
+              "keys": "ghbdtn",
+              "at": 0,
+              "reading": "привет",
+              "count": 1,
+              "head": [
+                "привет"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "привет",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "друг",
+          "chain": [],
+          "units": [
+            {
+              "keys": "lheu",
+              "at": 6,
+              "reading": "друг",
+              "count": 1,
+              "head": [
+                "друг"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "друг",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "еду",
+          "chain": [],
+          "units": [
+            {
+              "keys": "tle",
+              "at": 10,
+              "reading": "еду",
+              "count": 1,
+              "head": [
+                "еду"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "еду",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "к",
+          "chain": [],
+          "units": [
+            {
+              "keys": "r",
+              "at": 13,
+              "reading": "к",
+              "count": 1,
+              "head": [
+                "к"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "к",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "тебе",
+          "chain": [],
+          "units": [
+            {
+              "keys": "nt,t",
+              "at": 14,
+              "reading": "тебе",
+              "count": 1,
+              "head": [
+                "тебе"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "тебе",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "из",
+          "chain": [],
+          "units": [
+            {
+              "keys": "bp",
+              "at": 18,
+              "reading": "из",
+              "count": 1,
+              "head": [
+                "из"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "из",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "москвы",
+          "chain": [],
+          "units": [
+            {
+              "keys": "vjcrds",
+              "at": 20,
+              "reading": "москвы",
+              "count": 1,
+              "head": [
+                "москвы"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "москвы",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "в",
+          "chain": [],
+          "units": [
+            {
+              "keys": "d",
+              "at": 26,
+              "reading": "в",
+              "count": 1,
+              "head": [
+                "в"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "в",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "сеул",
+          "chain": [],
+          "units": [
+            {
+              "keys": "ctek",
+              "at": 27,
+              "reading": "сеул",
+              "count": 1,
+              "head": [
+                "сеул"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "сеул",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "везу",
+          "chain": [],
+          "units": [
+            {
+              "keys": "dtpe",
+              "at": 31,
+              "reading": "везу",
+              "count": 1,
+              "head": [
+                "везу"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "везу",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "книгу",
+          "chain": [],
+          "units": [
+            {
+              "keys": "rybue",
+              "at": 35,
+              "reading": "книгу",
+              "count": 1,
+              "head": [
+                "книгу"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "книгу",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "и",
+          "chain": [],
+          "units": [
+            {
+              "keys": "b",
+              "at": 40,
+              "reading": "и",
+              "count": 1,
+              "head": [
+                "и"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "и",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "literal": " "
+        }
+      ],
+      "span": [
+        0,
+        41
+      ],
+      "hint": "Открытка из Москвы, typed on a PC. Every word but one; that one insisted on being typed in its mother tongue."
+    },
+    {
+      "language": "zh",
+      "layout": "zh_pinyin",
+      "selector": "keyed",
+      "hops": [
+        "ru>en",
+        "en>zh"
+      ],
+      "words": [
+        {
+          "source": "чай",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "tea",
+              "index": 0,
+              "count": 3
+            },
+            {
+              "lang": "zh",
+              "word": "茶",
+              "index": 0,
+              "count": 2
+            }
+          ],
+          "units": [
+            {
+              "keys": "cha2",
+              "at": 41,
+              "reading": "ㄔㄚˊ",
+              "count": 23,
+              "head": [
+                "查",
+                "察",
+                "茶",
+                "叉"
+              ],
+              "index": 2,
+              "selected": null,
+              "out": "茶",
+              "choice": 23
+            }
+          ]
+        }
+      ],
+      "span": [
+        41,
+        45
+      ]
+    }
+  ]
+}

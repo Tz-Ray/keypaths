@@ -1,0 +1,53 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the zh_eten layout, from docs/10 §4.3 (M16). If a test against these fails, the code is wrong, not this file. `ciphertext`, `unit_lens` and `homophone_indices` are §4.3's ETen goldens; `readings` are the readings the units spell (the encoder's own reading choice); `zh_daqian_ciphertext` is the same text typed on Dàqiān with the same indices (§4.3 prints it for 你好 and 植物學; the others are the v1.0 Dàqiān keys of the same readings).",
+  "vectors": [
+    {
+      "plaintext": "你好",
+      "readings": ["ㄋㄧˇ", "ㄏㄠˇ"],
+      "ciphertext": "ne3hz3",
+      "unit_lens": [3, 3],
+      "homophone_indices": [0, 0],
+      "zh_daqian_ciphertext": "su3cl3"
+    },
+    {
+      "plaintext": "植物學",
+      "readings": ["ㄓˊ", "ㄨˋ", "ㄒㄩㄝˊ"],
+      "ciphertext": ",2x4cuw2",
+      "unit_lens": [2, 2, 4],
+      "homophone_indices": [5, 1, 0],
+      "zh_daqian_ciphertext": "56j4vm,6"
+    },
+    {
+      "plaintext": "無所不能",
+      "readings": ["ㄨˊ", "ㄙㄨㄛˇ", "ㄅㄨˋ", "ㄋㄥˊ"],
+      "ciphertext": "x2sxo3bx4n-2",
+      "unit_lens": [2, 4, 3, 3],
+      "homophone_indices": [0, 0, 0, 0],
+      "zh_daqian_ciphertext": "j6nji31j4s/6"
+    },
+    {
+      "plaintext": "明天見",
+      "readings": ["ㄇㄧㄥˊ", "ㄊㄧㄢ", "ㄐㄧㄢˋ"],
+      "ciphertext": "me-2te8ge84",
+      "unit_lens": [4, 3, 4],
+      "homophone_indices": [1, 0, 3],
+      "zh_daqian_ciphertext": "au/6wu0ru04"
+    },
+    {
+      "plaintext": "中國",
+      "readings": ["ㄓㄨㄥ", "ㄍㄨㄛˊ"],
+      "ciphertext": ",x-vxo2",
+      "unit_lens": [3, 4],
+      "homophone_indices": [0, 0],
+      "zh_daqian_ciphertext": "5j/eji6"
+    },
+    {
+      "plaintext": "兒子",
+      "readings": ["ㄦˊ", "ㄗˇ"],
+      "ciphertext": "=2;3",
+      "unit_lens": [2, 2],
+      "homophone_indices": [1, 0],
+      "zh_daqian_ciphertext": "-6y3"
+    }
+  ]
+}

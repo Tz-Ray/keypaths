@@ -1,0 +1,264 @@
+{
+  "format": "trace/1",
+  "source": "zh",
+  "text": "我的朋友水火土風",
+  "ciphertext": "katoutaishoukouyuusuibunnshagekikunikaza",
+  "leak": [
+    0,
+    8
+  ],
+  "residualBytes": 0,
+  "segments": [
+    {
+      "language": "ja",
+      "layout": "ja_romaji",
+      "selector": "keyed",
+      "hops": [
+        "zh>en",
+        "en>ja"
+      ],
+      "words": [
+        {
+          "source": "我",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "i",
+              "index": 0,
+              "count": 615
+            },
+            {
+              "lang": "ja",
+              "word": "下等",
+              "index": 5,
+              "count": 7
+            }
+          ],
+          "units": [
+            {
+              "keys": "katou",
+              "at": 0,
+              "reading": "かとう",
+              "count": 13,
+              "head": [
+                "加藤",
+                "下等",
+                "果糖",
+                "加糖"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "下等",
+              "choice": 14
+            }
+          ]
+        },
+        {
+          "source": "的",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "target",
+              "index": 0,
+              "count": 70
+            },
+            {
+              "lang": "ja",
+              "word": "対象",
+              "index": 0,
+              "count": 4
+            }
+          ],
+          "units": [
+            {
+              "keys": "taishou",
+              "at": 5,
+              "reading": "たいしょう",
+              "count": 13,
+              "head": [
+                "対象",
+                "大正",
+                "大賞",
+                "大将"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "対象",
+              "choice": 14
+            }
+          ]
+        },
+        {
+          "source": "朋友",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "friend",
+              "index": 1,
+              "count": 94
+            },
+            {
+              "lang": "ja",
+              "word": "交友",
+              "index": 0,
+              "count": 5
+            }
+          ],
+          "units": [
+            {
+              "keys": "kouyuu",
+              "at": 12,
+              "reading": "こうゆう",
+              "count": 5,
+              "head": [
+                "交友",
+                "交遊",
+                "公有",
+                "校友"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "交友",
+              "choice": 6
+            }
+          ]
+        },
+        {
+          "source": "水",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "water",
+              "index": 0,
+              "count": 638
+            },
+            {
+              "lang": "ja",
+              "word": "水分",
+              "index": 0,
+              "count": 7
+            }
+          ],
+          "units": [
+            {
+              "keys": "suibunn",
+              "at": 18,
+              "reading": "すいぶん",
+              "count": 1,
+              "head": [
+                "水分"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "水分",
+              "choice": 2
+            }
+          ]
+        },
+        {
+          "source": "火",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "fire",
+              "index": 0,
+              "count": 278
+            },
+            {
+              "lang": "ja",
+              "word": "射撃",
+              "index": 2,
+              "count": 5
+            }
+          ],
+          "units": [
+            {
+              "keys": "shageki",
+              "at": 25,
+              "reading": "しゃげき",
+              "count": 1,
+              "head": [
+                "射撃"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "射撃",
+              "choice": 2
+            }
+          ]
+        },
+        {
+          "source": "土",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "earth",
+              "index": 1,
+              "count": 176
+            },
+            {
+              "lang": "ja",
+              "word": "国",
+              "index": 8,
+              "count": 9
+            }
+          ],
+          "units": [
+            {
+              "keys": "kuni",
+              "at": 32,
+              "reading": "くに",
+              "count": 7,
+              "head": [
+                "国",
+                "邦",
+                "訓",
+                "圀"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "国",
+              "choice": 8
+            }
+          ]
+        },
+        {
+          "source": "風",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "wind",
+              "index": 0,
+              "count": 268
+            },
+            {
+              "lang": "ja",
+              "word": "風",
+              "index": 0,
+              "count": 22
+            }
+          ],
+          "units": [
+            {
+              "keys": "kaza",
+              "at": 36,
+              "reading": "かざ",
+              "count": 1,
+              "head": [
+                "風"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "風",
+              "choice": 2
+            }
+          ]
+        }
+      ],
+      "span": [
+        0,
+        40
+      ]
+    }
+  ]
+}

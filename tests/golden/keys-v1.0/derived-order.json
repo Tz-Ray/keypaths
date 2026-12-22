@@ -1,0 +1,1044 @@
+{
+ "_comment": "FROZEN derived-order fingerprints of the v1.0 tables (docs/07 §1.2): sha256 of the canonical serialization (tests/golden_fingerprint.py) of every candidate map the v1.0 loaders derive, plus mockmt-1 on a fixed sample. APPEND-ONLY golden: never regenerate, never edit.",
+ "provenance": {
+  "minted_from_commit": "a79379aed029bdaf6b781f5105a4a4de3acf5015",
+  "code_identical_to_tag": "v1.0",
+  "tag_commit": "216a21f9b98218e04da65723bc3a50b1ab05582b",
+  "tables_sha256": "2e8c5305ac52868917e1f7b48fc0aae20e2f23a4828eda4945ce8230dd260995",
+  "generator": "scripts/freeze_v1_corpus.py"
+ },
+ "serialization": "mapping -> [[key, value], ...] sorted by key (code point); tuple/list values keep their order; frozenset -> sorted list; json.dumps(ensure_ascii=False, separators=(',', ':')), UTF-8; sha256 hex",
+ "fingerprints": {
+  "zh_chars.candidates_by_reading": {
+   "sha256": "24354a172e49c98ae94dba90a9f4975a8f8be2bcfb24824776f45d66a86c010b",
+   "size": 1412
+  },
+  "zh_chars.readings_by_char": {
+   "sha256": "a094685bee3cd2ee0573fde6719f825af952285261d88f89f15c115a19bbb6e2",
+   "size": 18765
+  },
+  "zh_chars.valid_readings": {
+   "sha256": "7804d37ebbd2c67b5fba88ffc2ce31bbe6b945581510d97d924d6aa66abfd01a",
+   "size": 1412
+  },
+  "zh_phrases.readings_by_word": {
+   "sha256": "1ba112a7379ff44aefa4a9a359f37094170d577f76a1ab7e113a79cf4d67dbb1",
+   "size": 147733
+  },
+  "zh_phrases.freq_by_word": {
+   "sha256": "9d7e8bae7e710ebee91b9c544619036bb203fd66498bb74384b82d47cf8f66b2",
+   "size": 147733
+  },
+  "zh_phrases.max_word_len": {
+   "sha256": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8",
+   "size": null
+  },
+  "zh_daqian.symbol_to_key": {
+   "sha256": "1fca6591da80a2c45730c0016ca8030b470622fbcdf8268ffeaa10e799ed639d",
+   "size": 37
+  },
+  "zh_daqian.tone_to_key": {
+   "sha256": "67c9a3c2294f6a137366b9f975ff52077c42718a9c9b20bea2ea4d8f3946402c",
+   "size": 4
+  },
+  "cedict.glosses_by_trad": {
+   "sha256": "484836cb94c6c8bff3b24c7519f6823e102df3a2fb4258de171efc7bb8c935f1",
+   "size": 120953
+  },
+  "cedict.candidates_by_en": {
+   "sha256": "44c2d299421fd88ce7465bc6bebacaa098ade78e7eea403f4427921a85f3bd58",
+   "size": 49115
+  },
+  "cedict.max_trad_len": {
+   "sha256": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767",
+   "size": null
+  },
+  "skk.candidates_by_reading": {
+   "sha256": "5544282c5854a952ad9b2847eb9586fa110414c3f05b2fa649dd3b47f7244aa2",
+   "size": 130697
+  },
+  "skk.readings_by_word": {
+   "sha256": "7172cf5179a189dc42c176147c7bc93c80c7b2b0d4b23f979c132bf17fa58501",
+   "size": 166599
+  },
+  "skk.valid_readings": {
+   "sha256": "eac12e18e990d9816001bb8f233afc8c8d724073e41abc22146ea96c2e07941a",
+   "size": 130697
+  },
+  "skk.max_word_len": {
+   "sha256": "e29c9c180c6279b0b02abd6a1801c7c04082cf486ec027aa13515e4f3884bb6b",
+   "size": null
+  },
+  "jmdict.glosses_by_word": {
+   "sha256": "20b346cdb91bdab9134a4c837a4001a5a36a4ee5c384eb3d549aa875fe4891b4",
+   "size": 214704
+  },
+  "jmdict.candidates_by_en": {
+   "sha256": "46fdd66f9880012fb93f7c6f38e5f9e4ce11d1012a2f55c74eb53b14a6f9ba45",
+   "size": 76597
+  },
+  "es_en.translations_by_es": {
+   "sha256": "931341f5dd21850dde3a3fa9fd306585845e1b3d23f69ea554109b3a8cbe1137",
+   "size": 4497
+  },
+  "es_en.candidates_by_en": {
+   "sha256": "53fe69721f83949c28b1b7739cb6bbc23ae7365deffff200d2f6756048560856",
+   "size": 5813
+  },
+  "ja_romaji.kana_to_romaji": {
+   "sha256": "ebdefe9a9f9526c9f8f686020dee261c9c66c64d2bd2b2b55fc9c6060e349812",
+   "size": 109
+  },
+  "es_accent.rows": {
+   "sha256": "cab3802662669bb9937e1ffabdf60707f0b122789e791b6adfd06f42fd61db94",
+   "size": 25
+  },
+  "layout.zh_daqian.keys_for_reading": {
+   "sha256": "e1e4bf576e9d2f9ee49242788946199c3a99d30434323433e444dab9fc023a3d",
+   "size": 1412
+  },
+  "layout.zh_daqian.reading_for_keys": {
+   "sha256": "2c6a56618d5155d75ba7e4732a3ca36baf4ee8a0d4ed6a812f1748730eae03d5",
+   "size": 1412
+  },
+  "layout.ja_romaji.kana_to_romaji": {
+   "sha256": "d8fe4fcfcfd97295e2f7e7e30c1657203855297ff088c4d3aae8d1a15867ff80",
+   "size": 130722
+  },
+  "layout.ja_romaji.romaji_to_kana": {
+   "sha256": "a109e533baa00bdff2a3a59f7172ece697a39593602aa1890efa86d96765e8c1",
+   "size": 130722
+  },
+  "layout.es_accent.keys_for_word": {
+   "sha256": "4d009120d4e8e5c75e2f33a342adfed091020a5cf1d60824632b64a1b9c0d495",
+   "size": 51
+  },
+  "layout.es_accent.word_for_keys": {
+   "sha256": "ef842357169f39956088fc3ec0f82b4d9e7c3afd3b89b3163c0259d595aa40f5",
+   "size": 51
+  },
+  "layout.es_accent.word_chars": {
+   "sha256": "4f605658cef5199e9a906bf943b1828deb5bc337b4251c16fbfbf77374559c69",
+   "size": 51
+  }
+ },
+ "mockmt": {
+  "engine": "mockmt-1",
+  "function": "keypath.mockmt.translate_zh_to_en",
+  "sha256": "d7e01a1f70eba8bfb93407e9e9106577fb2c12773b593ba54552e14615b2aceb",
+  "pairs": [
+   [
+    "之",
+    "(possessive particle, literary equivalent of 的[de5])"
+   ],
+   [
+    "回",
+    "hui ethnic group (chinese muslims)"
+   ],
+   [
+    "是",
+    "to be (followed by substantives only)"
+   ],
+   [
+    "上",
+    "used in 上聲|上声[shang3 sheng1]"
+   ],
+   [
+    "我",
+    "i"
+   ],
+   [
+    "有",
+    "to have"
+   ],
+   [
+    "中",
+    "(bound form) china"
+   ],
+   [
+    "的",
+    "of"
+   ],
+   [
+    "地",
+    "-ly"
+   ],
+   [
+    "得",
+    "to obtain"
+   ],
+   [
+    "新聞",
+    "news"
+   ],
+   [
+    "了",
+    "(completed action marker)"
+   ],
+   [
+    "台灣",
+    "variant of 臺灣|台湾[tai2 wan1]"
+   ],
+   [
+    "或",
+    "maybe"
+   ],
+   [
+    "人",
+    "person"
+   ],
+   [
+    "年",
+    "surname nian"
+   ],
+   [
+    "下",
+    "down"
+   ],
+   [
+    "軟體",
+    "(of an animal) soft-bodied"
+   ],
+   [
+    "網路",
+    "network (computer, telecom)"
+   ],
+   [
+    "您",
+    "you (courteous, as opposed to informal 你[ni3])"
+   ],
+   [
+    "服務",
+    "to serve"
+   ],
+   [
+    "試",
+    "to test"
+   ],
+   [
+    "系統",
+    "system"
+   ],
+   [
+    "全球",
+    "the whole world"
+   ],
+   [
+    "和",
+    "surname he"
+   ],
+   [
+    "他",
+    "(third-person singular) (since the early 20th century, usu. male) he"
+   ],
+   [
+    "她",
+    "she"
+   ],
+   [
+    "所",
+    "actually"
+   ],
+   [
+    "資訊",
+    "information"
+   ],
+   [
+    "大",
+    "big"
+   ],
+   [
+    "而",
+    "and"
+   ],
+   [
+    "對",
+    "right"
+   ],
+   [
+    "你",
+    "you (informal, as opposed to courteous 您[nin2])"
+   ],
+   [
+    "國立",
+    "national"
+   ],
+   [
+    "資料",
+    "material"
+   ],
+   [
+    "也",
+    "surname ye"
+   ],
+   [
+    "時",
+    "surname shi"
+   ],
+   [
+    "十",
+    "ten"
+   ],
+   [
+    "不",
+    "no"
+   ],
+   [
+    "討論",
+    "to discuss"
+   ],
+   [
+    "請",
+    "to ask"
+   ],
+   [
+    "區",
+    "surname ou"
+   ],
+   [
+    "日",
+    "(bound form) sun"
+   ],
+   [
+    "於",
+    "(of time or place) in"
+   ],
+   [
+    "提供",
+    "to offer"
+   ],
+   [
+    "月",
+    "moon"
+   ],
+   [
+    "文章",
+    "article"
+   ],
+   [
+    "者",
+    "(after a verb or adjective) one who (is) ..."
+   ],
+   [
+    "相關",
+    "related"
+   ],
+   [
+    "電腦",
+    "computer"
+   ],
+   [
+    "小",
+    "small"
+   ],
+   [
+    "頁",
+    "head"
+   ],
+   [
+    "行政院",
+    "executive yuan, the executive branch of government under the constitution of republic of china, then of taiwan"
+   ],
+   [
+    "要",
+    "(bound form) to demand"
+   ],
+   [
+    "藥",
+    "medicine"
+   ],
+   [
+    "我們",
+    "we"
+   ],
+   [
+    "名",
+    "name"
+   ],
+   [
+    "本",
+    "(bound form) root"
+   ],
+   [
+    "可",
+    "(prefix) can"
+   ],
+   [
+    "股份有限公司",
+    "joint-stock limited company"
+   ],
+   [
+    "之回",
+    "(possessive particle, literary equivalent of 的[de5]) hui ethnic group (chinese muslims)"
+   ],
+   [
+    "回是",
+    "hui ethnic group (chinese muslims) to be (followed by substantives only)"
+   ],
+   [
+    "是上",
+    "to be (followed by substantives only) used in 上聲|上声[shang3 sheng1]"
+   ],
+   [
+    "上我",
+    "used in 上聲|上声[shang3 sheng1] i"
+   ],
+   [
+    "我有",
+    "i to have"
+   ],
+   [
+    "有中",
+    "to have (bound form) china"
+   ],
+   [
+    "中的",
+    "to hit the target"
+   ],
+   [
+    "的地",
+    "of -ly"
+   ],
+   [
+    "地得",
+    "-ly to obtain"
+   ],
+   [
+    "得新聞",
+    "to obtain news"
+   ],
+   [
+    "新聞了",
+    "news (completed action marker)"
+   ],
+   [
+    "了台灣",
+    "(completed action marker) variant of 臺灣|台湾[tai2 wan1]"
+   ],
+   [
+    "台灣或",
+    "variant of 臺灣|台湾[tai2 wan1] maybe"
+   ],
+   [
+    "或人",
+    "maybe person"
+   ],
+   [
+    "人年",
+    "person surname nian"
+   ],
+   [
+    "年下",
+    "(slang) the younger person in a romantic relationship"
+   ],
+   [
+    "下軟體",
+    "down (of an animal) soft-bodied"
+   ],
+   [
+    "軟體網路",
+    "(of an animal) soft-bodied network (computer, telecom)"
+   ],
+   [
+    "網路您",
+    "network (computer, telecom) you (courteous, as opposed to informal 你[ni3])"
+   ],
+   [
+    "您服務",
+    "you (courteous, as opposed to informal 你[ni3]) to serve"
+   ],
+   [
+    "服務試",
+    "to serve to test"
+   ],
+   [
+    "試系統",
+    "to test system"
+   ],
+   [
+    "系統全球",
+    "system the whole world"
+   ],
+   [
+    "全球和",
+    "the whole world surname he"
+   ],
+   [
+    "和他",
+    "surname he (third-person singular) (since the early 20th century, usu. male) he"
+   ],
+   [
+    "他她",
+    "(third-person singular) (since the early 20th century, usu. male) he she"
+   ],
+   [
+    "她所",
+    "she actually"
+   ],
+   [
+    "所資訊",
+    "actually information"
+   ],
+   [
+    "資訊大",
+    "information big"
+   ],
+   [
+    "大而",
+    "big and"
+   ],
+   [
+    "而對",
+    "and right"
+   ],
+   [
+    "對你",
+    "right you (informal, as opposed to courteous 您[nin2])"
+   ],
+   [
+    "你國立",
+    "you (informal, as opposed to courteous 您[nin2]) national"
+   ],
+   [
+    "國立資料",
+    "national material"
+   ],
+   [
+    "資料也",
+    "material surname ye"
+   ],
+   [
+    "也時",
+    "surname ye surname shi"
+   ],
+   [
+    "時十",
+    "surname shi ten"
+   ],
+   [
+    "十不",
+    "ten no"
+   ],
+   [
+    "不討論",
+    "no to discuss"
+   ],
+   [
+    "討論請",
+    "to discuss to ask"
+   ],
+   [
+    "請區",
+    "to ask surname ou"
+   ],
+   [
+    "區日",
+    "surname ou (bound form) sun"
+   ],
+   [
+    "日於",
+    "(bound form) sun (of time or place) in"
+   ],
+   [
+    "於提供",
+    "(of time or place) in to offer"
+   ],
+   [
+    "提供月",
+    "to offer moon"
+   ],
+   [
+    "月文章",
+    "moon article"
+   ],
+   [
+    "文章者",
+    "article (after a verb or adjective) one who (is) ..."
+   ],
+   [
+    "者相關",
+    "(after a verb or adjective) one who (is) ... related"
+   ],
+   [
+    "相關電腦",
+    "related computer"
+   ],
+   [
+    "電腦小",
+    "computer small"
+   ],
+   [
+    "〇",
+    "zero"
+   ],
+   [
+    "中國銀行",
+    "bank of china (boc)"
+   ],
+   [
+    "仲巴",
+    "see 仲巴縣|仲巴县[zhong4 ba1 xian4]"
+   ],
+   [
+    "傳動",
+    "drive (transmission in an engine)"
+   ],
+   [
+    "冷鏈",
+    "cold chain"
+   ],
+   [
+    "勾聯",
+    "variant of 勾連|勾连[gou1 lian2]"
+   ],
+   [
+    "叩門",
+    "to knock on a door"
+   ],
+   [
+    "商科",
+    "shangke corporation, prc it company (since 1994)"
+   ],
+   [
+    "坤包",
+    "woman's handbag or shoulder bag"
+   ],
+   [
+    "大關",
+    "see 大關縣|大关县[da4 guan1 xian4]"
+   ],
+   [
+    "孳息",
+    "interest (from an investment, esp. an endowment)"
+   ],
+   [
+    "小金庫",
+    "supplementary cash reserve"
+   ],
+   [
+    "年均日照",
+    "average annual sunshine (hours)"
+   ],
+   [
+    "必修課",
+    "required course"
+   ],
+   [
+    "戳搭",
+    "to knock"
+   ],
+   [
+    "捏一把汗",
+    "to break out into a cold sweat (idiom)"
+   ],
+   [
+    "放",
+    "to put"
+   ],
+   [
+    "時分",
+    "time"
+   ],
+   [
+    "松田",
+    "matsuda (japanese surname)"
+   ],
+   [
+    "橫肉",
+    "fierce-looking"
+   ],
+   [
+    "江口縣",
+    "jiangkou, a county in tongren city 銅仁市|铜仁市[tong2 ren2 shi4], guizhou"
+   ],
+   [
+    "淏",
+    "(literary) (of water) limpid"
+   ],
+   [
+    "火腿腸",
+    "ham sausage"
+   ],
+   [
+    "狂想",
+    "fantasy"
+   ],
+   [
+    "畫框",
+    "picture frame"
+   ],
+   [
+    "真言宗",
+    "shingon buddhism"
+   ],
+   [
+    "移動電話",
+    "mobile telephone"
+   ],
+   [
+    "紅毯",
+    "red carpet"
+   ],
+   [
+    "羅莊",
+    "see 羅莊區|罗庄区[luo2 zhuang1 qu1]"
+   ],
+   [
+    "腦充血",
+    "stroke"
+   ],
+   [
+    "茹古涵今",
+    "to take in (old and new experiences and sorrows)"
+   ],
+   [
+    "蛜蝛",
+    "woodlouse"
+   ],
+   [
+    "觸地得分",
+    "to score a try (sports)"
+   ],
+   [
+    "貴重",
+    "precious"
+   ],
+   [
+    "轉向盤",
+    "steering wheel"
+   ],
+   [
+    "那裡",
+    "there"
+   ],
+   [
+    "鐵板牛肉",
+    "beef grilled on a hot iron plate"
+   ],
+   [
+    "雅皮士",
+    "yuppie (loanword)"
+   ],
+   [
+    "頭半天兒",
+    "erhua variant of 頭半天|头半天[tou2 ban4 tian1]"
+   ],
+   [
+    "髥",
+    "old variant of 髯[ran2]"
+   ],
+   [
+    "一丁不識",
+    "(idiom) illiterate"
+   ],
+   [
+    "世界華文文學獎",
+    "world chinese language literature prize"
+   ],
+   [
+    "伯勞鳥",
+    "shrike (family laniidae)"
+   ],
+   [
+    "八風吹不倒",
+    "see 八風穴|八风穴[ba1 feng1 xue2] to blow no to fall"
+   ],
+   [
+    "匯流處",
+    "(of rivers etc) to converge to reside"
+   ],
+   [
+    "同軸電纜",
+    "coaxial cable"
+   ],
+   [
+    "地老天荒不了情",
+    "see 天荒地老[tian1 huang1 di4 lao3] no thanks (used to politely but informally decline) (bound form) feelings"
+   ],
+   [
+    "好福氣",
+    "good good fortune"
+   ],
+   [
+    "就回去",
+    "(after a suppositional clause) in that case to return"
+   ],
+   [
+    "德國話",
+    "germany dialect"
+   ],
+   [
+    "扛上來",
+    "to raise aloft with both hands to come up"
+   ],
+   [
+    "播出來",
+    "to broadcast to come"
+   ],
+   [
+    "普渡眾生",
+    "(buddhism, daoism) to deliver all sentient beings from suffering all living things"
+   ],
+   [
+    "機關團體",
+    "mechanism group"
+   ],
+   [
+    "洗洗弄弄",
+    "to wash to wash lane lane"
+   ],
+   [
+    "無與倫比",
+    "incomparable"
+   ],
+   [
+    "當前之計",
+    "the present time (possessive particle, literary equivalent of 的[de5]) surname ji"
+   ],
+   [
+    "禮運篇",
+    "surname li to move sheet"
+   ],
+   [
+    "綿綿不絕",
+    "continuous"
+   ],
+   [
+    "自毀前程",
+    "to destroy one's (reputation etc) future (career etc) prospects"
+   ],
+   [
+    "衣紫腰黃",
+    "clothes purple the waist and lower back surname huang or hwang"
+   ],
+   [
+    "買不到",
+    "to buy not to arrive"
+   ],
+   [
+    "週期性",
+    "periodic"
+   ],
+   [
+    "閃避不及",
+    "to dodge to fall short of"
+   ],
+   [
+    "順水行船",
+    "with the current to sail a boat"
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    " ",
+    " "
+   ],
+   [
+    "A",
+    "A"
+   ],
+   [
+    "ABC",
+    "A B C"
+   ],
+   [
+    "你好，世界！",
+    "hello ， world ！"
+   ],
+   [
+    "我愛 Python 3.11",
+    "i to love   P y t h o n   3 . 1 1"
+   ],
+   [
+    "😀你好",
+    "😀 hello"
+   ],
+   [
+    "ㄅㄆㄇㄈ",
+    "ㄅ ㄆ ㄇ ㄈ"
+   ],
+   [
+    "2026年9月22日",
+    "2 0 2 6 surname nian 9 moon 2 2 (bound form) sun"
+   ],
+   [
+    "中文English混合",
+    "chinese language E n g l i s h to mix"
+   ],
+   [
+    "臺灣",
+    "taiwan"
+   ],
+   [
+    "台湾",
+    "taiwan (abbr.) 湾"
+   ],
+   [
+    "東京",
+    "tokyo, capital of japan"
+   ],
+   [
+    "ＡＢＣ",
+    "Ａ Ｂ Ｃ"
+   ],
+   [
+    "〇一二三",
+    "zero one or two surname san"
+   ],
+   [
+    "…",
+    "…"
+   ],
+   [
+    "新聞學校",
+    "journalism to check"
+   ],
+   [
+    "一個個人",
+    "a number of person"
+   ],
+   [
+    "無所不能",
+    "omnipotent"
+   ],
+   [
+    "植物學",
+    "botany"
+   ],
+   [
+    "你好",
+    "hello"
+   ],
+   [
+    "工程處理教育學校的新聞",
+    "engineering to handle pedagogy to check of news"
+   ],
+   [
+    "銀行行長",
+    "bank bank president"
+   ],
+   [
+    "我愛😀台北101",
+    "i to love 😀 taipei, capital of taiwan 1 0 1"
+   ],
+   [
+    "銀行行人長大愛好重要音樂快樂",
+    "bank pedestrian to grow up to like important music happy"
+   ],
+   [
+    "好",
+    "good"
+   ],
+   [
+    "長長",
+    "long long"
+   ],
+   [
+    "行行行行",
+    "(bound form) row (bound form) row (bound form) row (bound form) row"
+   ],
+   [
+    "重樂樂和",
+    "to repeat surname le surname le surname he"
+   ],
+   [
+    "是事市世試視示室式勢",
+    "to be (followed by substantives only) matter market surname shi to test (literary, or bound form) to look at to show surname shi type power"
+   ],
+   [
+    "他說今天天氣中心",
+    "(third-person singular) (since the early 20th century, usu. male) he to persuade today weather center"
+   ],
+   [
+    "他八",
+    "(third-person singular) (since the early 20th century, usu. male) he eight"
+   ],
+   [
+    "兒子",
+    "son"
+   ],
+   [
+    "我們什麼謝謝禁",
+    "we what? to thank to endure"
+   ],
+   [
+    "一個的得和了不",
+    "a of to obtain surname he (completed action marker) no"
+   ],
+   [
+    "一骨碌",
+    "with a rolling or twisting movement"
+   ],
+   [
+    "你好😀世界",
+    "hello 😀 world"
+   ],
+   [
+    "A你 好B 2026年",
+    "A you (informal, as opposed to courteous 您[nin2])   good B   2 0 2 6 surname nian"
+   ],
+   [
+    "你好世界",
+    "hello world"
+   ],
+   [
+    "他對於小",
+    "(third-person singular) (since the early 20th century, usu. male) he regarding small"
+   ],
+   [
+    "他很好水火土風",
+    "(third-person singular) (since the early 20th century, usu. male) he very good surname shui surname huo surname tu wind"
+   ],
+   [
+    "我的朋友水火土風",
+    "i of friend surname shui surname huo surname tu wind"
+   ],
+   [
+    "我愛你們新聞學校他很好",
+    "i to love you (plural) journalism to check (third-person singular) (since the early 20th century, usu. male) he very good"
+   ],
+   [
+    "蚵埕灼礡鎰轍泭鵖",
+    "(tw) oyster (from taiwanese, tai-lo pr. [ô]) earthen jar to burn used in 磅礡|磅礴[pang2 bo2] ancient unit of weight equal to 20 or 24 liang 兩|两[liang3] rut a raft used in 鵖鴔|𱉝𫛡[bi1 fu2]"
+   ],
+   [
+    "甈麙瑊撻瘞聹璚貐",
+    "甈 麙 瑊 (bound form) to whip bury used in 耵聹|耵聍[ding1 ning2] half-circle jade ring 貐"
+   ],
+   [
+    "騢衿灝旌舋濯簋髐",
+    "(horse) collar vast (of water) banner variant of 釁|衅 variant of 櫂|棹[zhao4] ancient bronze food vessel with a round mouth and two or four handles (onom.) sound of arrows"
+   ],
+   [
+    "鷩怷攘謚蹅黰鋈襣",
+    "phasianus pictus 怷 (literary) to push up one's sleeves variant of 諡|谥[shi4] (coll.) to trudge (in mud, snow etc) bushy black hair -plated 襣"
+   ],
+   [
+    "鷧龥黊鳨鰏雧驇鷠",
+    "鷧 variant of 籲|吁[yu4] 黊 鳨 the ponyfishes, aka slipmouths (leiognathidae, a family of fishes in the order perciformes) 雧 驇 鷠"
+   ],
+   [
+    "蚵仔煎埕丞相灼熱",
+    "(tw) oyster omelette (from taiwanese, tai-lo pr. [ô-á-tsian]) earthen jar the most senior minister of many kingdoms or dynasties (with varying roles) burning hot"
+   ],
+   [
+    "鷩躲孿帕尛飛胎孬句墾航更ㄑ希只痴失入次雌斯ㄦ",
+    "phasianus pictus to hide twins to wrap 尛 to fly fetus (dialect) contracted form of 不好[bu4 hao3] variant of 勾[gou1] to reclaim (land) boat to change or replace ㄑ to hope variant of 隻|只[zhi1] imbecile to lose to enter next in sequence female slovakia ㄦ"
+   ],
+   [
+    "神秘、至誠、急遽、稿件",
+    "mysterious 、 sincere 、 rapid 、 piece of writing submitted for publication"
+   ],
+   [
+    "意謂、數不盡、盎、羔羊",
+    "to mean 、 countless 、 (literary) ancient earthenware container with a big belly and small mouth 、 sheep"
+   ],
+   [
+    "政治家、藐、疆界、餇",
+    "statesman 、 to despise 、 border 、 food"
+   ]
+  ]
+ }
+}

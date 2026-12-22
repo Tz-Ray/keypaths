@@ -1,0 +1,29 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the (ru, ru_jcuken) surface, from docs/07 §7 (M10). If a test against these fails, the code is wrong, not this file. Each vector is a hop-free one-word message whose source language and segment language are `source_language`, typed on `layout` (ЙЦУКЕН, Windows Russian KLID 00000419 on US key positions); a ru word is one unit, so `units` has one entry and `unit_lens` its length. Ciphertext goldens never depend on lexicon contents.",
+  "vectors": [
+    {
+      "plaintext": "привет",
+      "source_language": "ru",
+      "layout": "ru_jcuken",
+      "units": ["ghbdtn"],
+      "ciphertext": "ghbdtn",
+      "unit_lens": [6]
+    },
+    {
+      "plaintext": "хорошо",
+      "source_language": "ru",
+      "layout": "ru_jcuken",
+      "units": ["[jhjij"],
+      "ciphertext": "[jhjij",
+      "unit_lens": [6]
+    },
+    {
+      "plaintext": "ёжик",
+      "source_language": "ru",
+      "layout": "ru_jcuken",
+      "units": ["`;br"],
+      "ciphertext": "`;br",
+      "unit_lens": [4]
+    }
+  ]
+}

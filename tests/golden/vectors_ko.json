@@ -1,0 +1,37 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the (ko, ko_dubeolsik) surface, from docs/07 §6 (M9). If a test against these fails, the code is wrong, not this file. Each vector is a hop-free message whose source language and segment language are `source_language`, typed on `layout`; `units` are its ciphertext units in order (one per precomposed syllable or lone compatibility jamo), `unit_lens` their lengths. Ciphertext goldens never depend on lexicon contents.",
+  "vectors": [
+    {
+      "plaintext": "안녕하세요",
+      "source_language": "ko",
+      "layout": "ko_dubeolsik",
+      "units": ["dks", "sud", "gk", "tp", "dy"],
+      "ciphertext": "dkssudgktpdy",
+      "unit_lens": [3, 3, 2, 2, 2]
+    },
+    {
+      "plaintext": "한국어",
+      "source_language": "ko",
+      "layout": "ko_dubeolsik",
+      "units": ["gks", "rnr", "dj"],
+      "ciphertext": "gksrnrdj",
+      "unit_lens": [3, 3, 2]
+    },
+    {
+      "plaintext": "빠르다",
+      "source_language": "ko",
+      "layout": "ko_dubeolsik",
+      "units": ["Qk", "fm", "ek"],
+      "ciphertext": "Qkfmek",
+      "unit_lens": [2, 2, 2]
+    },
+    {
+      "plaintext": "ㅋㅋㅋ",
+      "source_language": "ko",
+      "layout": "ko_dubeolsik",
+      "units": ["z", "z", "z"],
+      "ciphertext": "zzz",
+      "unit_lens": [1, 1, 1]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the (zh, ko_dubeolsik) hanja-conversion surface (route tail homophone:ko_hanja, keystroke:ko_dubeolsik), from docs/07 §6 (M9). If a test against these fails, the code is wrong, not this file. Each vector is a hop-free zh message typed on ko_dubeolsik, encoded with `encode_kwargs`; `readings` are the Korean syllables its units spell (the §6 reading choice, encode only), `units` the ciphertext units in order, `unit_lens` their lengths, `homophone_indices` each unit's index among its syllable's single-character hanja.txt candidates (file order), and `words` the key's word entries (a word with a character outside zh_chars.tsv or without a single-character hanja entry is one tier-3 literal).",
+  "vectors": [
+    {
+      "plaintext": "國家",
+      "source_language": "zh",
+      "layout": "ko_dubeolsik",
+      "encode_kwargs": {},
+      "readings": ["국", "가"],
+      "units": ["rnr", "rk"],
+      "ciphertext": "rnrrk",
+      "unit_lens": [3, 2],
+      "homophone_indices": [0, 1],
+      "words": [
+        {"units": [{"len": 3, "homophone_index": 0}, {"len": 2, "homophone_index": 1}]}
+      ]
+    },
+    {
+      "plaintext": "十月",
+      "source_language": "zh",
+      "layout": "ko_dubeolsik",
+      "encode_kwargs": {},
+      "readings": ["시", "월"],
+      "units": ["tl", "dnjf"],
+      "ciphertext": "tldnjf",
+      "unit_lens": [2, 4],
+      "homophone_indices": [0, 0],
+      "words": [
+        {"units": [{"len": 2, "homophone_index": 0}, {"len": 4, "homophone_index": 0}]}
+      ]
+    },
+    {
+      "plaintext": "北京",
+      "source_language": "zh",
+      "layout": "ko_dubeolsik",
+      "encode_kwargs": {},
+      "readings": ["북", "경"],
+      "units": ["qnr", "rud"],
+      "ciphertext": "qnrrud",
+      "unit_lens": [3, 3],
+      "homophone_indices": [0, 0],
+      "words": [
+        {"units": [{"len": 3, "homophone_index": 0}, {"len": 3, "homophone_index": 0}]}
+      ],
+      "note": "docs/07 §6 prints `qnrrudd`, which its own Dubeolsik map cannot produce: 북 = q n r and 경 = r u d, and `rudd` types no unit. The map and the §3.12 unit arithmetic decide (DECISIONS 2026-09-23, M9 stage 3)."
+    },
+    {
+      "plaintext": "論文",
+      "source_language": "zh",
+      "layout": "ko_dubeolsik",
+      "encode_kwargs": {},
+      "readings": ["논", "문"],
+      "units": ["shs", "ans"],
+      "ciphertext": "shsans",
+      "unit_lens": [3, 3],
+      "homophone_indices": [0, 2],
+      "words": [
+        {"units": [{"len": 3, "homophone_index": 0}, {"len": 3, "homophone_index": 2}]}
+      ]
+    },
+    {
+      "plaintext": "討論",
+      "source_language": "zh",
+      "layout": "ko_dubeolsik",
+      "encode_kwargs": {},
+      "readings": ["토", "론"],
+      "units": ["xh", "fhs"],
+      "ciphertext": "xhfhs",
+      "unit_lens": [2, 3],
+      "homophone_indices": [1, 0],
+      "words": [
+        {"units": [{"len": 2, "homophone_index": 1}, {"len": 3, "homophone_index": 0}]}
+      ]
+    },
+    {
+      "plaintext": "二〇二六年",
+      "source_language": "zh",
+      "layout": "ko_dubeolsik",
+      "encode_kwargs": {"zh_words": ["二〇二六", "年"]},
+      "readings": ["년"],
+      "units": ["sus"],
+      "ciphertext": "sus",
+      "unit_lens": [3],
+      "homophone_indices": [0],
+      "words": [
+        {"literal": {"tier": 3, "text": "二〇二六"}},
+        {"units": [{"len": 3, "homophone_index": 0}]}
+      ],
+      "note": "〇 is in zh_chars.tsv but has no single-character hanja.txt entry, so the whole word 二〇二六 is one tier-3 literal (the zh_daqian word granularity)."
+    },
+    {
+      "plaintext": "北京乭",
+      "source_language": "zh",
+      "layout": "ko_dubeolsik",
+      "encode_kwargs": {},
+      "readings": ["북", "경"],
+      "units": ["qnr", "rud"],
+      "ciphertext": "qnrrud",
+      "unit_lens": [3, 3],
+      "homophone_indices": [0, 0],
+      "words": [
+        {"units": [{"len": 3, "homophone_index": 0}, {"len": 3, "homophone_index": 0}]},
+        {"literal": {"tier": 3, "text": "乭"}}
+      ],
+      "note": "乭 (Korean-made hanja, read 돌) has a single-character hanja.txt entry but is not in zh_chars.tsv, the zh text domain, so it is a tier-3 literal."
+    }
+  ]
+}

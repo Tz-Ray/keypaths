@@ -1,0 +1,196 @@
+{
+  "format": "trace/1",
+  "source": "en",
+  "text": "the old man and the sea, again!",
+  "ciphertext": "s84tp6c04-6s84c93y94",
+  "leak": [
+    11,
+    31
+  ],
+  "residualBytes": 11,
+  "segments": [
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [
+        "en>zh"
+      ],
+      "words": [
+        {
+          "source": "the old man and the sea, again!",
+          "chain": [],
+          "units": [
+            {
+              "keys": "s84",
+              "at": 0,
+              "reading": "ㄋㄚˋ",
+              "count": 25,
+              "head": [
+                "內",
+                "那",
+                "納",
+                "娜"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "那",
+              "choice": 25
+            },
+            {
+              "keys": "tp6",
+              "at": 3,
+              "reading": "ㄔㄣˊ",
+              "count": 49,
+              "head": [
+                "陳",
+                "橙",
+                "沈",
+                "晨"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "陳",
+              "choice": 49
+            },
+            {
+              "keys": "c04",
+              "at": 6,
+              "reading": "ㄏㄢˋ",
+              "count": 61,
+              "head": [
+                "和",
+                "感",
+                "含",
+                "漢"
+              ],
+              "index": 3,
+              "selected": null,
+              "out": "漢",
+              "choice": 61
+            },
+            {
+              "keys": "-6",
+              "at": 9,
+              "reading": "ㄦˊ",
+              "count": 28,
+              "head": [
+                "而",
+                "兒",
+                "陑",
+                "洏"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "而",
+              "choice": 28
+            },
+            {
+              "keys": "s84",
+              "at": 11,
+              "reading": "ㄋㄚˋ",
+              "count": 25,
+              "head": [
+                "內",
+                "那",
+                "納",
+                "娜"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "那",
+              "choice": 25
+            },
+            {
+              "keys": "c93",
+              "at": 14,
+              "reading": "ㄏㄞˇ",
+              "count": 6,
+              "head": [
+                "海",
+                "嗨",
+                "醯",
+                "醢"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "海",
+              "choice": 6
+            },
+            {
+              "keys": "y94",
+              "at": 17,
+              "reading": "ㄗㄞˋ",
+              "count": 7,
+              "head": [
+                "在",
+                "再",
+                "載",
+                "儎"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "再",
+              "choice": 7
+            }
+          ],
+          "tier2": {
+            "engine": "mockmt-1",
+            "back": "surname na surname chen han ethnic group and surname na surname hai again",
+            "patch": [
+              [
+                0,
+                6,
+                "th"
+              ],
+              [
+                8,
+                10,
+                "old"
+              ],
+              [
+                11,
+                16,
+                ""
+              ],
+              [
+                17,
+                25,
+                ""
+              ],
+              [
+                27,
+                40,
+                ""
+              ],
+              [
+                45,
+                51,
+                "th"
+              ],
+              [
+                53,
+                54,
+                "se"
+              ],
+              [
+                55,
+                67,
+                ","
+              ],
+              [
+                73,
+                73,
+                "!"
+              ]
+            ]
+          }
+        }
+      ],
+      "span": [
+        0,
+        20
+      ]
+    }
+  ]
+}

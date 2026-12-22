@@ -1,0 +1,328 @@
+{
+  "format": "trace/1",
+  "source": "ko",
+  "text": "안녕하세요 한영 전환하는 걸 또 깜빡했어요 ㅋㅋ",
+  "ciphertext": "dkssudgktpdygksdudwjsghksgksmsrjfEhRkaQkrgoTdjdyzz",
+  "leak": [
+    0,
+    26
+  ],
+  "residualBytes": 0,
+  "segments": [
+    {
+      "language": "ko",
+      "layout": "ko_dubeolsik",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "안녕하세요",
+          "chain": [],
+          "units": [
+            {
+              "keys": "dks",
+              "at": 0,
+              "reading": "안",
+              "count": 1,
+              "head": [
+                "안"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "안",
+              "choice": null
+            },
+            {
+              "keys": "sud",
+              "at": 3,
+              "reading": "녕",
+              "count": 1,
+              "head": [
+                "녕"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "녕",
+              "choice": null
+            },
+            {
+              "keys": "gk",
+              "at": 6,
+              "reading": "하",
+              "count": 1,
+              "head": [
+                "하"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "하",
+              "choice": null
+            },
+            {
+              "keys": "tp",
+              "at": 8,
+              "reading": "세",
+              "count": 1,
+              "head": [
+                "세"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "세",
+              "choice": null
+            },
+            {
+              "keys": "dy",
+              "at": 10,
+              "reading": "요",
+              "count": 1,
+              "head": [
+                "요"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "요",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "한영",
+          "chain": [],
+          "units": [
+            {
+              "keys": "gks",
+              "at": 12,
+              "reading": "한",
+              "count": 1,
+              "head": [
+                "한"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "한",
+              "choice": null
+            },
+            {
+              "keys": "dud",
+              "at": 15,
+              "reading": "영",
+              "count": 1,
+              "head": [
+                "영"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "영",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "전환하는",
+          "chain": [],
+          "units": [
+            {
+              "keys": "wjs",
+              "at": 18,
+              "reading": "전",
+              "count": 1,
+              "head": [
+                "전"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "전",
+              "choice": null
+            },
+            {
+              "keys": "ghks",
+              "at": 21,
+              "reading": "환",
+              "count": 1,
+              "head": [
+                "환"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "환",
+              "choice": null
+            },
+            {
+              "keys": "gk",
+              "at": 25,
+              "reading": "하",
+              "count": 1,
+              "head": [
+                "하"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "하",
+              "choice": null
+            },
+            {
+              "keys": "sms",
+              "at": 27,
+              "reading": "는",
+              "count": 1,
+              "head": [
+                "는"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "는",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "걸",
+          "chain": [],
+          "units": [
+            {
+              "keys": "rjf",
+              "at": 30,
+              "reading": "걸",
+              "count": 1,
+              "head": [
+                "걸"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "걸",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "또",
+          "chain": [],
+          "units": [
+            {
+              "keys": "Eh",
+              "at": 33,
+              "reading": "또",
+              "count": 1,
+              "head": [
+                "또"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "또",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "깜빡했어요",
+          "chain": [],
+          "units": [
+            {
+              "keys": "Rka",
+              "at": 35,
+              "reading": "깜",
+              "count": 1,
+              "head": [
+                "깜"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "깜",
+              "choice": null
+            },
+            {
+              "keys": "Qkr",
+              "at": 38,
+              "reading": "빡",
+              "count": 1,
+              "head": [
+                "빡"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "빡",
+              "choice": null
+            },
+            {
+              "keys": "goT",
+              "at": 41,
+              "reading": "했",
+              "count": 1,
+              "head": [
+                "했"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "했",
+              "choice": null
+            },
+            {
+              "keys": "dj",
+              "at": 44,
+              "reading": "어",
+              "count": 1,
+              "head": [
+                "어"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "어",
+              "choice": null
+            },
+            {
+              "keys": "dy",
+              "at": 46,
+              "reading": "요",
+              "count": 1,
+              "head": [
+                "요"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "요",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "ㅋㅋ",
+          "chain": [],
+          "units": [
+            {
+              "keys": "z",
+              "at": 48,
+              "reading": "ㅋ",
+              "count": 1,
+              "head": [
+                "ㅋ"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "ㅋ",
+              "choice": null
+            },
+            {
+              "keys": "z",
+              "at": 49,
+              "reading": "ㅋ",
+              "count": 1,
+              "head": [
+                "ㅋ"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "ㅋ",
+              "choice": null
+            }
+          ]
+        }
+      ],
+      "span": [
+        0,
+        50
+      ],
+      "hint": "Nobody pressed the key to the right of the space bar."
+    }
+  ]
+}

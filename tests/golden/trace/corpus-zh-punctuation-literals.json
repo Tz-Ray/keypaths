@@ -1,0 +1,107 @@
+{
+  "format": "trace/1",
+  "source": "zh",
+  "text": "你好，世界！",
+  "ciphertext": "su3cl3g4ru,4",
+  "leak": [
+    2,
+    6
+  ],
+  "residualBytes": 6,
+  "segments": [
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "你好",
+          "chain": [],
+          "units": [
+            {
+              "keys": "su3",
+              "at": 0,
+              "reading": "ㄋㄧˇ",
+              "count": 32,
+              "head": [
+                "你",
+                "妳",
+                "尼",
+                "擬"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "你",
+              "choice": 32
+            },
+            {
+              "keys": "cl3",
+              "at": 3,
+              "reading": "ㄏㄠˇ",
+              "count": 4,
+              "head": [
+                "好",
+                "郝",
+                "㝀",
+                "㚼"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "好",
+              "choice": 4
+            }
+          ]
+        },
+        {
+          "literal": "，"
+        },
+        {
+          "source": "世界",
+          "chain": [],
+          "units": [
+            {
+              "keys": "g4",
+              "at": 6,
+              "reading": "ㄕˋ",
+              "count": 100,
+              "head": [
+                "是",
+                "市",
+                "事",
+                "試"
+              ],
+              "index": 9,
+              "selected": null,
+              "out": "世",
+              "choice": 100
+            },
+            {
+              "keys": "ru,4",
+              "at": 8,
+              "reading": "ㄐㄧㄝˋ",
+              "count": 52,
+              "head": [
+                "介",
+                "解",
+                "界",
+                "械"
+              ],
+              "index": 2,
+              "selected": null,
+              "out": "界",
+              "choice": 52
+            }
+          ]
+        },
+        {
+          "literal": "！"
+        }
+      ],
+      "span": [
+        0,
+        12
+      ]
+    }
+  ]
+}

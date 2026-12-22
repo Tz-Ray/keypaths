@@ -1,0 +1,18 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the ja_kana surface, from docs/10 §5 (M16). If a test against these fails, the code is wrong, not this file. Each vector is a hop-free ja message encoded with default (keyed) options on ja_kana: its kana reading, its ciphertext (the reading's JIS kana keys), the ciphertext of the same text on ja_romaji (the keyed twin: same words, same index), the unit lens and the homophone_index (null: a kana-identity unit, the text is its own reading). `rejected` are chunks §5 rejects on ja_kana; `inline_negative` is §5's negative golden: the chunk under an inline key raises KeyValidationError, while keyed it reads its kana (ja_romaji's inline split would read its last digit as a selector: candidate 3 of the first kana); `lheu` is how 05's chunk parses on ja_kana (docs/10 §1.9).",
+  "vectors": [
+    {"plaintext": "ありがとう", "reading": "ありがとう", "ciphertext": "3lt[s4", "romaji": "arigatou", "unit_lens": [6], "homophone_index": null},
+    {"plaintext": "日本語", "reading": "にっぽんご", "ciphertext": "iZ-]yb[", "romaji": "nipponngo", "unit_lens": [7], "homophone_index": 0},
+    {"plaintext": "東京", "reading": "とうきょう", "ciphertext": "s4g(4", "romaji": "toukyou", "unit_lens": [5], "homophone_index": 0},
+    {"plaintext": "猫", "reading": "ねこ", "ciphertext": ",b", "romaji": "neko", "unit_lens": [2], "homophone_index": 0},
+    {"plaintext": "むずかしい", "reading": "むずかしい", "ciphertext": "\\r[tde", "romaji": "muzukashii", "unit_lens": [6], "homophone_index": null},
+    {"plaintext": "がっこう", "reading": "がっこう", "ciphertext": "t[Zb4", "romaji": "gakkou", "unit_lens": [5], "homophone_index": null},
+    {"plaintext": "きって", "reading": "きって", "ciphertext": "gZw", "romaji": "kitte", "unit_lens": [3], "homophone_index": null},
+    {"plaintext": "ぱん", "reading": "ぱん", "ciphertext": "f]y", "romaji": "pann", "unit_lens": [3], "homophone_index": null},
+    {"plaintext": "こゑ", "reading": "こゑ", "ciphertext": "b+", "romaji": "kowe", "unit_lens": [2], "homophone_index": null},
+    {"plaintext": "しほさゐ", "reading": "しほさゐ", "ciphertext": "d-xV", "romaji": "shihosawi", "unit_lens": [4], "homophone_index": null}
+  ],
+  "rejected": ["4["],
+  "inline_negative": {"chunk": "t3", "unit": {"len": 2}, "keyed": "かあ", "romaji_inline_would_read": "可"},
+  "lheu": "りくいな"
+}

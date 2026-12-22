@@ -1,0 +1,132 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the (vi, vi_vni) surface, from docs/10 §6.6 (M15 stretch). If a test against these fails, the code is wrong, not this file. `vectors`: the VNI column of §6.6's table, each a hop-free vi message encoded on vi_vni with default options: its ciphertext and unit lens (hòa / hoà and thủy / thuỷ are one row each in the spec, two vectors here). The Telex column and the seam goldens are tests/golden/vectors_vi_telex.json.",
+  "vectors": [
+    {
+      "plaintext": "việt",
+      "ciphertext": "vie65t",
+      "unit_lens": [
+        6
+      ]
+    },
+    {
+      "plaintext": "người",
+      "ciphertext": "ngu7o72i",
+      "unit_lens": [
+        8
+      ]
+    },
+    {
+      "plaintext": "đường",
+      "ciphertext": "d9u7o72ng",
+      "unit_lens": [
+        9
+      ]
+    },
+    {
+      "plaintext": "quốc",
+      "ciphertext": "quo61c",
+      "unit_lens": [
+        6
+      ]
+    },
+    {
+      "plaintext": "gì",
+      "ciphertext": "gi2",
+      "unit_lens": [
+        3
+      ]
+    },
+    {
+      "plaintext": "hòa",
+      "ciphertext": "ho2a",
+      "unit_lens": [
+        4
+      ]
+    },
+    {
+      "plaintext": "hoà",
+      "ciphertext": "hoa2",
+      "unit_lens": [
+        4
+      ]
+    },
+    {
+      "plaintext": "thủy",
+      "ciphertext": "thu3y",
+      "unit_lens": [
+        5
+      ]
+    },
+    {
+      "plaintext": "thuỷ",
+      "ciphertext": "thuy3",
+      "unit_lens": [
+        5
+      ]
+    },
+    {
+      "plaintext": "tiếng",
+      "ciphertext": "tie61ng",
+      "unit_lens": [
+        7
+      ]
+    },
+    {
+      "plaintext": "được",
+      "ciphertext": "d9u7o75c",
+      "unit_lens": [
+        8
+      ]
+    },
+    {
+      "plaintext": "phở",
+      "ciphertext": "pho73",
+      "unit_lens": [
+        5
+      ]
+    },
+    {
+      "plaintext": "xin chào",
+      "ciphertext": "xincha2o",
+      "unit_lens": [
+        3,
+        5
+      ]
+    },
+    {
+      "plaintext": "cảm ơn",
+      "ciphertext": "ca3mo7n",
+      "unit_lens": [
+        4,
+        3
+      ]
+    },
+    {
+      "plaintext": "Việt Nam",
+      "ciphertext": "vie65tnam",
+      "unit_lens": [
+        6,
+        3
+      ]
+    },
+    {
+      "plaintext": "tôi có gì",
+      "ciphertext": "to6ico1gi2",
+      "unit_lens": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "plaintext": "chúc mừng năm mới",
+      "ciphertext": "chu1cmu72ngna8mmo71i",
+      "unit_lens": [
+        5,
+        6,
+        4,
+        5
+      ]
+    }
+  ]
+}

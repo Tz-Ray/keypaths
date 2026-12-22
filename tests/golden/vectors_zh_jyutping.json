@@ -1,0 +1,28 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the zh_jyutping surface, from docs/10 §4.4 (M16). If a test against these fails, the code is wrong, not this file. Each vector is a hop-free zh message encoded with default options on zh_jyutping: its ciphertext (the readings as written, one per character), unit lens, homophone_index values (the candidate index on the Jyutping layer) and the candidate-set size of each unit's reading; a null `set_sizes` is one the spec does not print. `puns` are §4.4's tested pun facts: a chunk looked up on zh_pinyin and on zh_jyutping, with its rank-0 candidate and candidate count on each (null where the chunk is not well-formed), and where a character sits in each list (null where it is not in it).",
+  "vectors": [
+    {"plaintext": "你好", "ciphertext": "nei5hou2", "unit_lens": [4, 4], "homophone_indices": [0, 0], "set_sizes": [14, 2]},
+    {"plaintext": "香港", "ciphertext": "hoeng1gong2", "unit_lens": [6, 5], "homophone_indices": [1, 0], "set_sizes": null},
+    {"plaintext": "銀行", "ciphertext": "ngan4hang4", "unit_lens": [5, 5], "homophone_indices": [0, 0], "set_sizes": null},
+    {"plaintext": "廣東話", "ciphertext": "gwong2dung1waa6", "unit_lens": [6, 5, 4], "homophone_indices": [0, 0, 0], "set_sizes": null},
+    {"plaintext": "中文", "ciphertext": "zung1man4", "unit_lens": [5, 4], "homophone_indices": [0, 0], "set_sizes": [69, 46]},
+    {"plaintext": "倉頡", "ciphertext": "cong1kit3", "unit_lens": [5, 4], "homophone_indices": [0, 4], "set_sizes": null},
+    {"plaintext": "我愛你", "ciphertext": "ngo5oi3nei5", "unit_lens": [4, 3, 4], "homophone_indices": [0, 0, 0], "set_sizes": null},
+    {"plaintext": "歡迎家", "ciphertext": "fun1jing4gaa1", "unit_lens": [4, 5, 4], "homophone_indices": [0, 4, 0], "set_sizes": [17, 54, 28]}
+  ],
+  "puns": [
+    {"chunk": "hou2", "char": "好",
+     "zh_pinyin": {"rank0": "侯", "count": 21, "index": null},
+     "zh_jyutping": {"rank0": "好", "count": 2, "index": 0}},
+    {"chunk": "si1", "char": "詩",
+     "zh_pinyin": {"rank0": "司", "count": 51, "index": null},
+     "zh_jyutping": {"rank0": "司", "count": 68, "index": 7}},
+    {"chunk": "shi1", "char": "詩",
+     "zh_pinyin": {"rank0": "師", "count": 39, "index": 3},
+     "zh_jyutping": null},
+    {"chunk": "nei5", "char": "你",
+     "zh_pinyin": null,
+     "zh_jyutping": {"rank0": "你", "count": 14, "index": 0}}
+  ],
+  "analyze": {"nei5": 14, "zung1": 69, "jyu4": 113}
+}

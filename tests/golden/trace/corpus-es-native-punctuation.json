@@ -1,0 +1,154 @@
+{
+  "format": "trace/1",
+  "source": "es",
+  "text": "¡hola, señor garçon! ¿qué tal? (año 2026)",
+  "ciphertext": "holasen1orgarc1onque1talan1o",
+  "leak": [
+    15,
+    41
+  ],
+  "residualBytes": 17,
+  "segments": [
+    {
+      "language": "es",
+      "layout": "es_accent",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "literal": "¡"
+        },
+        {
+          "source": "hola",
+          "chain": [],
+          "units": [
+            {
+              "keys": "hola",
+              "at": 0,
+              "reading": "hola",
+              "count": 1,
+              "head": [
+                "hola"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "hola",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "literal": ", "
+        },
+        {
+          "source": "señor",
+          "chain": [],
+          "units": [
+            {
+              "keys": "sen1or",
+              "at": 4,
+              "reading": "señor",
+              "count": 1,
+              "head": [
+                "señor"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "señor",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "garçon",
+          "chain": [],
+          "units": [
+            {
+              "keys": "garc1on",
+              "at": 10,
+              "reading": "garçon",
+              "count": 1,
+              "head": [
+                "garçon"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "garçon",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "literal": "! ¿"
+        },
+        {
+          "source": "qué",
+          "chain": [],
+          "units": [
+            {
+              "keys": "que1",
+              "at": 17,
+              "reading": "qué",
+              "count": 1,
+              "head": [
+                "qué"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "qué",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "tal",
+          "chain": [],
+          "units": [
+            {
+              "keys": "tal",
+              "at": 21,
+              "reading": "tal",
+              "count": 1,
+              "head": [
+                "tal"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "tal",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "literal": "? ("
+        },
+        {
+          "source": "año",
+          "chain": [],
+          "units": [
+            {
+              "keys": "an1o",
+              "at": 24,
+              "reading": "año",
+              "count": 1,
+              "head": [
+                "año"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "año",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "literal": " 2026)"
+        }
+      ],
+      "span": [
+        0,
+        28
+      ]
+    }
+  ]
+}

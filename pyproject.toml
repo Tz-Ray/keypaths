@@ -1,0 +1,43 @@
+[build-system]
+# 77: PEP 639 `license` (an SPDX expression) and `license-files`
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keypath"
+version = "3.0.1"
+description = "KeyPath — a multi-language IME-keystroke puzzle cipher"
+readme = "README.md"
+requires-python = ">=3.11"
+# The code is MIT (LICENSE); the tables shipped as keypath/_tables/ carry
+# their sources' licenses (tables/LICENSES.md), whose full texts are in
+# LICENSES/ and ship in the wheel's dist-info (scripts/check_wheel.py).
+license = "MIT AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later AND CC-BY-SA-3.0 AND CC-BY-SA-4.0 AND BSD-3-Clause AND Unicode-3.0"
+license-files = ["LICENSE", "LICENSES/*.txt"]
+
+[project.urls]
+Homepage = "https://tz-ray.github.io/keypath/"
+Source = "https://github.com/Tz-Ray/keypaths"
+
+[project.scripts]
+keypath = "keypath.cli:main"
+
+[tool.setuptools]
+packages = [
+    "keypath",
+    "keypath.layouts",
+    "keypath.edges",
+    "keypath.surfaces",
+    "keypath._tables",
+]
+# Only the package-data globs below ship as data: never tables/raw/
+# (docs/07 §9), whatever a manifest or a VCS plugin would add.
+include-package-data = false
+
+[tool.setuptools.package-dir]
+# The committed tables ship inside the package as keypath/_tables/, where
+# keypath.tables.tables_dir() finds them in an installed wheel.
+"keypath._tables" = "tables"
+
+[tool.setuptools.package-data]
+"keypath._tables" = ["VERSIONS.md", "LICENSES.md", "*.tsv", "editions/*.md"]

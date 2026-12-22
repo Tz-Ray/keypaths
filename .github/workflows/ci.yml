@@ -1,0 +1,84 @@
+# docs/07 §9: pytest on Python 3.11, 3.12 and 3.13, plus a wheel job that
+# builds the wheel, installs it into a fresh venv and smoke-tests the install
+# from outside the repo.  Network is used only to check out and install
+# (pip, setuptools for the build); every step after that runs with the
+# network disabled for Python (PIP_NO_INDEX and a dead proxy), so nothing
+# can fetch data.
+#
+# The pytest job also checks out the public site (Tz-Ray/keypath) next to
+# this repository, so the site-parity tests (tests/site_parity.py) run.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: pytest (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    defaults:
+      run:
+        working-directory: keypaths
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: keypaths
+      - name: Check out the public site next to it (public; no token)
+        uses: actions/checkout@v5
+        with:
+          repository: Tz-Ray/keypath
+          path: keypath-site
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: python -m pip install -e . pytest==8.4.1
+      - name: Test (offline; node is preinstalled for the demo tests)
+        env:
+          PIP_NO_INDEX: "1"
+          http_proxy: http://127.0.0.1:9
+          https_proxy: http://127.0.0.1:9
+          KEYPATH_SITE: ${{ github.workspace }}/keypath-site
+        run: python -m pytest -q -rs
+
+  wheel:
+    name: wheel (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Build the wheel
+        run: python -m pip wheel --no-deps --wheel-dir dist .
+      - name: Install it into a fresh venv
+        run: |
+          python -m venv "$RUNNER_TEMP/wheel-venv"
+          "$RUNNER_TEMP/wheel-venv/bin/python" -m pip install --no-deps dist/keypath-*.whl
+      - name: Check the wheel and smoke-test the install from outside the repo (offline)
+        working-directory: ${{ runner.temp }}
+        env:
+          PIP_NO_INDEX: "1"
+          http_proxy: http://127.0.0.1:9
+          https_proxy: http://127.0.0.1:9
+        run: |
+          unset KEYPATH_TABLES PYTHONPATH
+          ls -l "$GITHUB_WORKSPACE"/dist/keypath-*.whl
+          python -m zipfile -l "$GITHUB_WORKSPACE"/dist/keypath-*.whl | grep '_tables/'
+          # encode 你好 -> su3cl3 and 明 -> ab on zh_cangjie, decode every shipped challenge with
+          # --ciphertext-file, assert the wheel's table set (07 §9)
+          python "$GITHUB_WORKSPACE/scripts/check_wheel.py" \
+            "$GITHUB_WORKSPACE"/dist/keypath-*.whl --venv "$RUNNER_TEMP/wheel-venv"

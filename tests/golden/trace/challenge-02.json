@@ -1,0 +1,244 @@
+{
+  "format": "trace/1",
+  "source": "es",
+  "text": "el pingüino canta la canción para mi amigo",
+  "ciphertext": "elpingu4inocantalacancio1n54ji3u.3",
+  "leak": [
+    1,
+    42
+  ],
+  "residualBytes": 1,
+  "segments": [
+    {
+      "language": "es",
+      "layout": "es_accent",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "el",
+          "chain": [],
+          "units": [
+            {
+              "keys": "el",
+              "at": 0,
+              "reading": "el",
+              "count": 1,
+              "head": [
+                "el"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "el",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "pingüino",
+          "chain": [],
+          "units": [
+            {
+              "keys": "pingu4ino",
+              "at": 2,
+              "reading": "pingüino",
+              "count": 1,
+              "head": [
+                "pingüino"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "pingüino",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "canta",
+          "chain": [],
+          "units": [
+            {
+              "keys": "canta",
+              "at": 11,
+              "reading": "canta",
+              "count": 1,
+              "head": [
+                "canta"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "canta",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "la",
+          "chain": [],
+          "units": [
+            {
+              "keys": "la",
+              "at": 16,
+              "reading": "la",
+              "count": 1,
+              "head": [
+                "la"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "la",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "canción",
+          "chain": [],
+          "units": [
+            {
+              "keys": "cancio1n",
+              "at": 18,
+              "reading": "canción",
+              "count": 1,
+              "head": [
+                "canción"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "canción",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "literal": " "
+        }
+      ],
+      "span": [
+        0,
+        26
+      ],
+      "hint": "dos teclados, un mensaje"
+    },
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [
+        "es>en",
+        "en>zh"
+      ],
+      "words": [
+        {
+          "source": "para",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "to",
+              "index": 1,
+              "count": 2
+            },
+            {
+              "lang": "zh",
+              "word": "至",
+              "index": 2,
+              "count": 4
+            }
+          ],
+          "units": [
+            {
+              "keys": "54",
+              "at": 26,
+              "reading": "ㄓˋ",
+              "count": 134,
+              "head": [
+                "製",
+                "至",
+                "知",
+                "制"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "至",
+              "choice": 134
+            }
+          ]
+        },
+        {
+          "source": "mi",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "my",
+              "index": 0,
+              "count": 1
+            },
+            {
+              "lang": "zh",
+              "word": "我",
+              "index": 2,
+              "count": 3
+            }
+          ],
+          "units": [
+            {
+              "keys": "ji3",
+              "at": 28,
+              "reading": "ㄨㄛˇ",
+              "count": 4,
+              "head": [
+                "我",
+                "捰",
+                "婐",
+                "婑"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "我",
+              "choice": 4
+            }
+          ]
+        },
+        {
+          "source": "amigo",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "friend",
+              "index": 0,
+              "count": 2
+            },
+            {
+              "lang": "zh",
+              "word": "友",
+              "index": 0,
+              "count": 1
+            }
+          ],
+          "units": [
+            {
+              "keys": "u.3",
+              "at": 31,
+              "reading": "ㄧㄡˇ",
+              "count": 30,
+              "head": [
+                "有",
+                "友",
+                "酉",
+                "眑"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "友",
+              "choice": 30
+            }
+          ]
+        }
+      ],
+      "span": [
+        26,
+        34
+      ]
+    }
+  ]
+}

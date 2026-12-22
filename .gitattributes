@@ -1,0 +1,7 @@
+# docs/07 §1.10: these paths hold frozen, hash-pinned bytes (tables,
+# manifests, shipped keys, goldens, the demo). Git must never convert
+# their line endings, whatever core.autocrlf says on a checkout.
+tables/** -text
+puzzles/** -text
+tests/golden/** -text
+demo/index.html -text

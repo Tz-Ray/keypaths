@@ -1,0 +1,213 @@
+{
+  "_comment": "APPEND-ONLY golden triple: the docs/07 §10 M10 acceptance message (source ru; segments [ru native on ru_jcuken, ru->en->zh on zh_daqian, ru native, ru->en->zh on zh_daqian]), whose ciphertext puts ЙЦУКЕН punctuation keys (ж ; · х [ · б , · ё `) next to Dàqiān punctuation keys (ㄤ ; · ㄡ . · ㄦ -): `w;b.4[kt,` is 湯 肉 then хлеб, and `to`-4` is ещё then 二. Minted 2026-09-23 (M10 stage 2) against the tables/VERSIONS.md edition named by the key. If a test against it fails, the code is wrong, not this file (docs/07 §1.1, §1.9): re-encoding `plaintext` with `segments` must give `ciphertext` and `key` (ignoring keypath and tables_sha256), and decode(ciphertext, key) must give `plaintext`.",
+  "plaintext": "на ужин суп, мясо, хлеб и чай. дай ещё два",
+  "source_language": "ru",
+  "segments": [
+    {
+      "length": 8,
+      "route": "ru"
+    },
+    {
+      "length": 9,
+      "route": "zh",
+      "layout": "zh_daqian"
+    },
+    {
+      "length": 22,
+      "route": "ru",
+      "layout": "ru_jcuken"
+    },
+    {
+      "length": 3,
+      "route": "zh",
+      "layout": "zh_daqian"
+    }
+  ],
+  "ciphertext": "yfe;byw;b.4[kt,bxfqlfqto`-4",
+  "key": {
+    "keypath": "1.1",
+    "tables_sha256": "67a40391169bcb9b891b52c84e126fb386e5b9b6e1153665ea55aba214c161f2",
+    "source_language": "ru",
+    "segments": [
+      {
+        "language": "ru",
+        "layout": "ru_jcuken",
+        "route": [
+          "keystroke:ru_jcuken"
+        ],
+        "selector_mode": "keyed",
+        "words": [
+          {
+            "units": [
+              {
+                "len": 2
+              }
+            ]
+          },
+          {
+            "units": [
+              {
+                "len": 4
+              }
+            ]
+          },
+          {
+            "literal": {
+              "tier": 3,
+              "text": " "
+            }
+          }
+        ]
+      },
+      {
+        "language": "zh",
+        "layout": "zh_daqian",
+        "route": [
+          "translate:ru>en",
+          "translate:en>zh",
+          "homophone:zh",
+          "keystroke:zh_daqian"
+        ],
+        "selector_mode": "keyed",
+        "words": [
+          {
+            "units": [
+              {
+                "len": 2,
+                "homophone_index": 0
+              }
+            ],
+            "translations": [
+              {
+                "tier": 1,
+                "index": 0
+              },
+              {
+                "tier": 1,
+                "index": 2
+              }
+            ]
+          },
+          {
+            "literal": {
+              "tier": 3,
+              "text": ", "
+            }
+          },
+          {
+            "units": [
+              {
+                "len": 3,
+                "homophone_index": 1
+              }
+            ],
+            "translations": [
+              {
+                "tier": 1,
+                "index": 0
+              },
+              {
+                "tier": 1,
+                "index": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "ru",
+        "layout": "ru_jcuken",
+        "route": [
+          "keystroke:ru_jcuken"
+        ],
+        "selector_mode": "keyed",
+        "words": [
+          {
+            "literal": {
+              "tier": 3,
+              "text": ", "
+            }
+          },
+          {
+            "units": [
+              {
+                "len": 4
+              }
+            ]
+          },
+          {
+            "units": [
+              {
+                "len": 1
+              }
+            ]
+          },
+          {
+            "units": [
+              {
+                "len": 3
+              }
+            ]
+          },
+          {
+            "literal": {
+              "tier": 3,
+              "text": ". "
+            }
+          },
+          {
+            "units": [
+              {
+                "len": 3
+              }
+            ]
+          },
+          {
+            "units": [
+              {
+                "len": 3
+              }
+            ]
+          },
+          {
+            "literal": {
+              "tier": 3,
+              "text": " "
+            }
+          }
+        ]
+      },
+      {
+        "language": "zh",
+        "layout": "zh_daqian",
+        "route": [
+          "translate:ru>en",
+          "translate:en>zh",
+          "homophone:zh",
+          "keystroke:zh_daqian"
+        ],
+        "selector_mode": "keyed",
+        "words": [
+          {
+            "units": [
+              {
+                "len": 2,
+                "homophone_index": 0
+              }
+            ],
+            "translations": [
+              {
+                "tier": 1,
+                "index": 0
+              },
+              {
+                "tier": 1,
+                "index": 0
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the zh_pinyin layout, from docs/07 §5 (M8). If a test against these fails, the code is wrong, not this file. `readings` are the readings the units spell; when `explicit_readings` is true they are passed to encode (06 §9 heteronym style), else the encoder's own reading choice produces them. `homophone_indices` are the §5 index golden: each equals the zh_daqian key's index for the same text and options (the cross-layout equality test).",
+  "vectors": [
+    {
+      "plaintext": "你好",
+      "readings": ["ㄋㄧˇ", "ㄏㄠˇ"],
+      "explicit_readings": false,
+      "ciphertext": "ni3hao3",
+      "unit_lens": [3, 4],
+      "homophone_indices": [0, 0],
+      "zh_daqian_ciphertext": "su3cl3"
+    },
+    {
+      "plaintext": "植物學",
+      "readings": ["ㄓˊ", "ㄨˋ", "ㄒㄩㄝˊ"],
+      "explicit_readings": false,
+      "ciphertext": "zhi2wu4xue2",
+      "unit_lens": [4, 3, 4],
+      "homophone_indices": [5, 1, 0],
+      "zh_daqian_ciphertext": "56j4vm,6"
+    },
+    {
+      "plaintext": "無所不能",
+      "readings": ["ㄨˊ", "ㄙㄨㄛˇ", "ㄅㄨˋ", "ㄋㄥˊ"],
+      "explicit_readings": false,
+      "ciphertext": "wu2suo3bu4neng2",
+      "unit_lens": [3, 4, 3, 5],
+      "homophone_indices": [0, 0, 0, 0],
+      "zh_daqian_ciphertext": "j6nji31j4s/6"
+    },
+    {
+      "plaintext": "攣",
+      "readings": ["ㄌㄩㄢˊ"],
+      "explicit_readings": true,
+      "ciphertext": "lvan2",
+      "unit_lens": [5],
+      "homophone_indices": [0],
+      "zh_daqian_ciphertext": "xm06"
+    },
+    {
+      "plaintext": "攣",
+      "readings": ["ㄌㄧㄢˋ"],
+      "explicit_readings": false,
+      "ciphertext": "lian4",
+      "unit_lens": [5],
+      "homophone_indices": [6],
+      "zh_daqian_ciphertext": "xu04"
+    },
+    {
+      "plaintext": "誒",
+      "readings": ["ㄝˋ"],
+      "explicit_readings": true,
+      "ciphertext": "eh4",
+      "unit_lens": [3],
+      "homophone_indices": [0],
+      "zh_daqian_ciphertext": ",4"
+    }
+  ]
+}

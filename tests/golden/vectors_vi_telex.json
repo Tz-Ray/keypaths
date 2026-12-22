@@ -1,0 +1,225 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the (vi, vi_telex) surface, from docs/10 §6.6 (M15). If a test against these fails, the code is wrong, not this file. `vectors`: the Telex column of §6.6's table, each a hop-free vi message encoded with default options: its ciphertext and unit lens (hòa / hoà and thủy / thuỷ are one row each in the spec, two vectors here). `seam`: §6.6's seam goldens (vi source, vi_telex): the ciphertext, the key's word entries, and the leakage as leaked / plaintext characters.",
+  "vectors": [
+    {
+      "plaintext": "việt",
+      "ciphertext": "vieejt",
+      "unit_lens": [
+        6
+      ]
+    },
+    {
+      "plaintext": "người",
+      "ciphertext": "nguwowfi",
+      "unit_lens": [
+        8
+      ]
+    },
+    {
+      "plaintext": "đường",
+      "ciphertext": "dduwowfng",
+      "unit_lens": [
+        9
+      ]
+    },
+    {
+      "plaintext": "quốc",
+      "ciphertext": "quoosc",
+      "unit_lens": [
+        6
+      ]
+    },
+    {
+      "plaintext": "gì",
+      "ciphertext": "gif",
+      "unit_lens": [
+        3
+      ]
+    },
+    {
+      "plaintext": "hòa",
+      "ciphertext": "hofa",
+      "unit_lens": [
+        4
+      ]
+    },
+    {
+      "plaintext": "hoà",
+      "ciphertext": "hoaf",
+      "unit_lens": [
+        4
+      ]
+    },
+    {
+      "plaintext": "thủy",
+      "ciphertext": "thury",
+      "unit_lens": [
+        5
+      ]
+    },
+    {
+      "plaintext": "thuỷ",
+      "ciphertext": "thuyr",
+      "unit_lens": [
+        5
+      ]
+    },
+    {
+      "plaintext": "tiếng",
+      "ciphertext": "tieesng",
+      "unit_lens": [
+        7
+      ]
+    },
+    {
+      "plaintext": "được",
+      "ciphertext": "dduwowjc",
+      "unit_lens": [
+        8
+      ]
+    },
+    {
+      "plaintext": "phở",
+      "ciphertext": "phowr",
+      "unit_lens": [
+        5
+      ]
+    },
+    {
+      "plaintext": "xin chào",
+      "ciphertext": "xinchafo",
+      "unit_lens": [
+        3,
+        5
+      ]
+    },
+    {
+      "plaintext": "cảm ơn",
+      "ciphertext": "carmown",
+      "unit_lens": [
+        4,
+        3
+      ]
+    },
+    {
+      "plaintext": "Việt Nam",
+      "ciphertext": "vieejtnam",
+      "unit_lens": [
+        6,
+        3
+      ]
+    },
+    {
+      "plaintext": "tôi có gì",
+      "ciphertext": "tooicosgif",
+      "unit_lens": [
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "plaintext": "chúc mừng năm mới",
+      "ciphertext": "chuscmuwfngnawmmowsi",
+      "unit_lens": [
+        5,
+        6,
+        4,
+        5
+      ]
+    }
+  ],
+  "seam": [
+    {
+      "plaintext": "the man can sing",
+      "ciphertext": "themancansing",
+      "words": [
+        {
+          "units": [
+            {
+              "len": 3
+            }
+          ]
+        },
+        {
+          "units": [
+            {
+              "len": 3
+            }
+          ]
+        },
+        {
+          "units": [
+            {
+              "len": 3
+            }
+          ]
+        },
+        {
+          "units": [
+            {
+              "len": 4
+            }
+          ]
+        }
+      ],
+      "leaked": 0,
+      "chars": 16
+    },
+    {
+      "plaintext": "the cat sat on the mat",
+      "ciphertext": "theonthe",
+      "words": [
+        {
+          "units": [
+            {
+              "len": 3
+            }
+          ]
+        },
+        {
+          "literal": {
+            "tier": 3,
+            "text": " cat sat "
+          }
+        },
+        {
+          "units": [
+            {
+              "len": 2
+            }
+          ]
+        },
+        {
+          "units": [
+            {
+              "len": 3
+            }
+          ]
+        },
+        {
+          "literal": {
+            "tier": 3,
+            "text": " mat"
+          }
+        }
+      ],
+      "leaked": 13,
+      "chars": 22
+    },
+    {
+      "plaintext": "xoong is of",
+      "ciphertext": "",
+      "words": [
+        {
+          "literal": {
+            "tier": 3,
+            "text": "xoong is of"
+          }
+        }
+      ],
+      "leaked": 11,
+      "chars": 11
+    }
+  ]
+}

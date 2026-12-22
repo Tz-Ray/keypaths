@@ -1,0 +1,138 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the (el, el_greek) surface and the en>el hop, from docs/10 §7.1 and §7.3 (M17). If a test against these fails, the code is wrong, not this file. `vectors`: §7.1's goldens, each a hop-free el message encoded with default options (one word, one unit): the plaintext as written, its normalization (ΟΔΟΣ → οδος, final ς U+03C2), the ciphertext and unit lens. `lists`: §7.3's el→en lists (the lists an en>el index points into) and the en→el list of `cat`. `hops`: §7.3's en words encoded onto (el, el_greek): the el word the hop takes, the ciphertext, the en>el record index and the length of that word's el→en list.",
+  "vectors": [
+    {
+      "plaintext": "καλημέρα",
+      "normalized": "καλημέρα",
+      "ciphertext": "kalhm;era",
+      "unit_lens": [
+        9
+      ]
+    },
+    {
+      "plaintext": "ευχαριστώ",
+      "normalized": "ευχαριστώ",
+      "ciphertext": "eyxarist;v",
+      "unit_lens": [
+        10
+      ]
+    },
+    {
+      "plaintext": "θάλασσα",
+      "normalized": "θάλασσα",
+      "ciphertext": "u;alassa",
+      "unit_lens": [
+        8
+      ]
+    },
+    {
+      "plaintext": "ωραίος",
+      "normalized": "ωραίος",
+      "ciphertext": "vra;iow",
+      "unit_lens": [
+        7
+      ]
+    },
+    {
+      "plaintext": "καΐκι",
+      "normalized": "καΐκι",
+      "ciphertext": "kaWiki",
+      "unit_lens": [
+        6
+      ]
+    },
+    {
+      "plaintext": "ψυχή",
+      "normalized": "ψυχή",
+      "ciphertext": "cyx;h",
+      "unit_lens": [
+        5
+      ]
+    },
+    {
+      "plaintext": "σκύλος",
+      "normalized": "σκύλος",
+      "ciphertext": "sk;ylow",
+      "unit_lens": [
+        7
+      ]
+    },
+    {
+      "plaintext": "προϊόν",
+      "normalized": "προϊόν",
+      "ciphertext": "pro:i;on",
+      "unit_lens": [
+        8
+      ]
+    },
+    {
+      "plaintext": "ΟΔΟΣ",
+      "normalized": "οδος",
+      "ciphertext": "odow",
+      "unit_lens": [
+        4
+      ]
+    }
+  ],
+  "lists": {
+    "el>en": {
+      "θάλασσα": [
+        "sea"
+      ],
+      "φίλος": [
+        "friend",
+        "mate",
+        "buddy"
+      ],
+      "γάτα": [
+        "queen",
+        "cat"
+      ]
+    },
+    "en>el": {
+      "cat": [
+        "γάτα",
+        "γάτος",
+        "γατί"
+      ]
+    }
+  },
+  "hops": [
+    {
+      "source_language": "en",
+      "plaintext": "cat",
+      "route": [
+        "translate:en>el",
+        "keystroke:el_greek"
+      ],
+      "word": "γάτα",
+      "ciphertext": "g;ata",
+      "index": 1,
+      "count": 2
+    },
+    {
+      "source_language": "en",
+      "plaintext": "sea",
+      "route": [
+        "translate:en>el",
+        "keystroke:el_greek"
+      ],
+      "word": "θάλασσα",
+      "ciphertext": "u;alassa",
+      "index": 0,
+      "count": 1
+    },
+    {
+      "source_language": "en",
+      "plaintext": "friend",
+      "route": [
+        "translate:en>el",
+        "keystroke:el_greek"
+      ],
+      "word": "φίλος",
+      "ciphertext": "f;ilow",
+      "index": 0,
+      "count": 3
+    }
+  ]
+}

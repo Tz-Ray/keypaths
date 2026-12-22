@@ -1,0 +1,39 @@
+# Raw data downloads (re-derivable via scripts/fetch_raw.py; see tables/VERSIONS.md)
+# Processed compact TSVs in tables/ ARE committed — only raw sources are ignored.
+tables/raw/
+*.zip
+*.gz
+*.tar
+*.u8
+SKK-JISYO.*
+!SKK-JISYO.*.tsv
+jmdict*.json
+cedict*.txt
+cedict*.u8
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+# Drafts the puzzle-setting guide's commands write (docs/08, Conventions)
+/draft*.json
+/probe.json

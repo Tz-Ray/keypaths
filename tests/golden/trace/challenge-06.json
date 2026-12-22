@@ -1,0 +1,477 @@
+{
+  "format": "trace/1",
+  "source": "zh",
+  "text": "幸福的家庭都是相似的不幸的家庭各有各的不幸",
+  "ciphertext": "godqhrwjrrkwjdehtltkdtkwjrbu2xing4de5ctvmzek4u.3ek42k7qnfgod",
+  "leak": [
+    0,
+    21
+  ],
+  "residualBytes": 0,
+  "segments": [
+    {
+      "language": "zh",
+      "layout": "ko_dubeolsik",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "幸福",
+          "chain": [],
+          "units": [
+            {
+              "keys": "god",
+              "at": 0,
+              "reading": "행",
+              "count": 33,
+              "head": [
+                "行",
+                "幸",
+                "杏",
+                "倖"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "幸",
+              "choice": 33
+            },
+            {
+              "keys": "qhr",
+              "at": 3,
+              "reading": "복",
+              "count": 92,
+              "head": [
+                "福",
+                "服",
+                "復",
+                "伏"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "福",
+              "choice": 92
+            }
+          ]
+        },
+        {
+          "source": "的",
+          "chain": [],
+          "units": [
+            {
+              "keys": "wjr",
+              "at": 6,
+              "reading": "적",
+              "count": 116,
+              "head": [
+                "赤",
+                "的",
+                "敵",
+                "適"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "的",
+              "choice": 116
+            }
+          ]
+        },
+        {
+          "source": "家庭",
+          "chain": [],
+          "units": [
+            {
+              "keys": "rk",
+              "at": 9,
+              "reading": "가",
+              "count": 125,
+              "head": [
+                "可",
+                "家",
+                "加",
+                "歌"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "家",
+              "choice": 125
+            },
+            {
+              "keys": "wjd",
+              "at": 11,
+              "reading": "정",
+              "count": 249,
+              "head": [
+                "正",
+                "定",
+                "丁",
+                "政"
+              ],
+              "index": 5,
+              "selected": null,
+              "out": "庭",
+              "choice": 249
+            }
+          ]
+        },
+        {
+          "source": "都是",
+          "chain": [],
+          "units": [
+            {
+              "keys": "eh",
+              "at": 14,
+              "reading": "도",
+              "count": 202,
+              "head": [
+                "刀",
+                "道",
+                "度",
+                "圖"
+              ],
+              "index": 5,
+              "selected": null,
+              "out": "都",
+              "choice": 202
+            },
+            {
+              "keys": "tl",
+              "at": 16,
+              "reading": "시",
+              "count": 146,
+              "head": [
+                "十",
+                "時",
+                "始",
+                "示"
+              ],
+              "index": 9,
+              "selected": null,
+              "out": "是",
+              "choice": 146
+            }
+          ]
+        },
+        {
+          "source": "相似",
+          "chain": [],
+          "units": [
+            {
+              "keys": "tkd",
+              "at": 18,
+              "reading": "상",
+              "count": 134,
+              "head": [
+                "上",
+                "相",
+                "想",
+                "常"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "相",
+              "choice": 134
+            },
+            {
+              "keys": "tk",
+              "at": 21,
+              "reading": "사",
+              "count": 299,
+              "head": [
+                "四",
+                "事",
+                "食",
+                "士"
+              ],
+              "index": 19,
+              "selected": null,
+              "out": "似",
+              "choice": 299
+            }
+          ]
+        },
+        {
+          "source": "的",
+          "chain": [],
+          "units": [
+            {
+              "keys": "wjr",
+              "at": 23,
+              "reading": "적",
+              "count": 116,
+              "head": [
+                "赤",
+                "的",
+                "敵",
+                "適"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "的",
+              "choice": 116
+            }
+          ]
+        }
+      ],
+      "span": [
+        0,
+        26
+      ],
+      "hint": "…несчастлива по-своему."
+    },
+    {
+      "language": "zh",
+      "layout": "zh_pinyin",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "不幸",
+          "chain": [],
+          "units": [
+            {
+              "keys": "bu2",
+              "at": 26,
+              "reading": "ㄅㄨˊ",
+              "count": 2,
+              "head": [
+                "不",
+                "醭"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "不",
+              "choice": 2
+            },
+            {
+              "keys": "xing4",
+              "at": 29,
+              "reading": "ㄒㄧㄥˋ",
+              "count": 17,
+              "head": [
+                "行",
+                "性",
+                "興",
+                "姓"
+              ],
+              "index": 4,
+              "selected": null,
+              "out": "幸",
+              "choice": 17
+            }
+          ]
+        },
+        {
+          "source": "的",
+          "chain": [],
+          "units": [
+            {
+              "keys": "de5",
+              "at": 34,
+              "reading": "ㄉㄜ˙",
+              "count": 10,
+              "head": [
+                "地",
+                "的",
+                "得",
+                "底"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "的",
+              "choice": 10
+            }
+          ]
+        }
+      ],
+      "span": [
+        26,
+        37
+      ]
+    },
+    {
+      "language": "ru",
+      "layout": "ru_jcuken",
+      "selector": "keyed",
+      "hops": [
+        "zh>en",
+        "en>ru"
+      ],
+      "words": [
+        {
+          "source": "家庭",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "family",
+              "index": 1,
+              "count": 480
+            },
+            {
+              "lang": "ru",
+              "word": "семья",
+              "index": 0,
+              "count": 1
+            }
+          ],
+          "units": [
+            {
+              "keys": "ctvmz",
+              "at": 37,
+              "reading": "семья",
+              "count": 1,
+              "head": [
+                "семья"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "семья",
+              "choice": null
+            }
+          ]
+        }
+      ],
+      "span": [
+        37,
+        42
+      ]
+    },
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "各有",
+          "chain": [],
+          "units": [
+            {
+              "keys": "ek4",
+              "at": 42,
+              "reading": "ㄍㄜˋ",
+              "count": 12,
+              "head": [
+                "個",
+                "各",
+                "虼",
+                "鉻"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "各",
+              "choice": 12
+            },
+            {
+              "keys": "u.3",
+              "at": 45,
+              "reading": "ㄧㄡˇ",
+              "count": 30,
+              "head": [
+                "有",
+                "友",
+                "酉",
+                "眑"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "有",
+              "choice": 30
+            }
+          ]
+        },
+        {
+          "source": "各的",
+          "chain": [],
+          "units": [
+            {
+              "keys": "ek4",
+              "at": 48,
+              "reading": "ㄍㄜˋ",
+              "count": 12,
+              "head": [
+                "個",
+                "各",
+                "虼",
+                "鉻"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "各",
+              "choice": 12
+            },
+            {
+              "keys": "2k7",
+              "at": 51,
+              "reading": "ㄉㄜ˙",
+              "count": 10,
+              "head": [
+                "地",
+                "的",
+                "得",
+                "底"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "的",
+              "choice": 10
+            }
+          ]
+        }
+      ],
+      "span": [
+        42,
+        54
+      ]
+    },
+    {
+      "language": "zh",
+      "layout": "ko_dubeolsik",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "不幸",
+          "chain": [],
+          "units": [
+            {
+              "keys": "qnf",
+              "at": 54,
+              "reading": "불",
+              "count": 46,
+              "head": [
+                "不",
+                "佛",
+                "拂",
+                "弗"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "不",
+              "choice": 46
+            },
+            {
+              "keys": "god",
+              "at": 57,
+              "reading": "행",
+              "count": 33,
+              "head": [
+                "行",
+                "幸",
+                "杏",
+                "倖"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "幸",
+              "choice": 33
+            }
+          ]
+        }
+      ],
+      "span": [
+        54,
+        60
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "format": "trace/1",
+  "source": "zh",
+  "text": "子曰學而時習之不亦說乎有朋自遠方來不亦樂乎",
+  "ciphertext": "zi3yue1xue2er2shi2xi2zhi1bu2yi4shuo1hu1dblheuwkdnjsqkdfobu2yi4le4hu1",
+  "leak": [
+    0,
+    21
+  ],
+  "residualBytes": 0,
+  "segments": [
+    {
+      "language": "zh",
+      "layout": "zh_pinyin",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "子曰",
+          "chain": [],
+          "units": [
+            {
+              "keys": "zi3",
+              "at": 0,
+              "reading": "ㄗˇ",
+              "count": 26,
+              "head": [
+                "子",
+                "仔",
+                "姊",
+                "紫"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "子",
+              "choice": 26
+            },
+            {
+              "keys": "yue1",
+              "at": 3,
+              "reading": "ㄩㄝ",
+              "count": 5,
+              "head": [
+                "約",
+                "曰",
+                "焥",
+                "箹"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "曰",
+              "choice": 5
+            }
+          ]
+        },
+        {
+          "source": "學",
+          "chain": [],
+          "units": [
+            {
+              "keys": "xue2",
+              "at": 7,
+              "reading": "ㄒㄩㄝˊ",
+              "count": 16,
+              "head": [
+                "學",
+                "尋",
+                "穴",
+                "嶨"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "學",
+              "choice": 16
+            }
+          ]
+        },
+        {
+          "source": "而",
+          "chain": [],
+          "units": [
+            {
+              "keys": "er2",
+              "at": 11,
+              "reading": "ㄦˊ",
+              "count": 28,
+              "head": [
+                "而",
+                "兒",
+                "陑",
+                "洏"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "而",
+              "choice": 28
+            }
+          ]
+        },
+        {
+          "source": "時",
+          "chain": [],
+          "units": [
+            {
+              "keys": "shi2",
+              "at": 14,
+              "reading": "ㄕˊ",
+              "count": 32,
+              "head": [
+                "十",
+                "時",
+                "什",
+                "實"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "時",
+              "choice": 32
+            }
+          ]
+        },
+        {
+          "source": "習",
+          "chain": [],
+          "units": [
+            {
+              "keys": "xi2",
+              "at": 18,
+              "reading": "ㄒㄧˊ",
+              "count": 57,
+              "head": [
+                "習",
+                "息",
+                "席",
+                "濕"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "習",
+              "choice": 57
+            }
+          ]
+        },
+        {
+          "source": "之",
+          "chain": [],
+          "units": [
+            {
+              "keys": "zhi1",
+              "at": 21,
+              "reading": "ㄓ",
+              "count": 52,
+              "head": [
+                "之",
+                "只",
+                "知",
+                "支"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "之",
+              "choice": 52
+            }
+          ]
+        },
+        {
+          "source": "不亦",
+          "chain": [],
+          "units": [
+            {
+              "keys": "bu2",
+              "at": 25,
+              "reading": "ㄅㄨˊ",
+              "count": 2,
+              "head": [
+                "不",
+                "醭"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "不",
+              "choice": 2
+            },
+            {
+              "keys": "yi4",
+              "at": 28,
+              "reading": "ㄧˋ",
+              "count": 215,
+              "head": [
+                "一",
+                "意",
+                "議",
+                "液"
+              ],
+              "index": 12,
+              "selected": null,
+              "out": "亦",
+              "choice": 215
+            }
+          ]
+        },
+        {
+          "source": "說",
+          "chain": [],
+          "units": [
+            {
+              "keys": "shuo1",
+              "at": 31,
+              "reading": "ㄕㄨㄛ",
+              "count": 3,
+              "head": [
+                "說",
+                "哾",
+                "説"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "說",
+              "choice": 3
+            }
+          ]
+        },
+        {
+          "source": "乎",
+          "chain": [],
+          "units": [
+            {
+              "keys": "hu1",
+              "at": 36,
+              "reading": "ㄏㄨ",
+              "count": 46,
+              "head": [
+                "戲",
+                "乎",
+                "呼",
+                "糊"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "乎",
+              "choice": 46
+            }
+          ]
+        }
+      ],
+      "span": [
+        0,
+        39
+      ],
+      "hint": "The Master said it. Seoul recites it. One word came from even farther away."
+    },
+    {
+      "language": "zh",
+      "layout": "ko_dubeolsik",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "有",
+          "chain": [],
+          "units": [
+            {
+              "keys": "db",
+              "at": 39,
+              "reading": "유",
+              "count": 289,
+              "head": [
+                "有",
+                "流",
+                "由",
+                "油"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "有",
+              "choice": 289
+            }
+          ]
+        }
+      ],
+      "span": [
+        39,
+        41
+      ]
+    },
+    {
+      "language": "ru",
+      "layout": "ru_jcuken",
+      "selector": "keyed",
+      "hops": [
+        "zh>en",
+        "en>ru"
+      ],
+      "words": [
+        {
+          "source": "朋",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "friend",
+              "index": 4,
+              "count": 94
+            },
+            {
+              "lang": "ru",
+              "word": "друг",
+              "index": 0,
+              "count": 2
+            }
+          ],
+          "units": [
+            {
+              "keys": "lheu",
+              "at": 41,
+              "reading": "друг",
+              "count": 1,
+              "head": [
+                "друг"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "друг",
+              "choice": null
+            }
+          ]
+        }
+      ],
+      "span": [
+        41,
+        45
+      ]
+    },
+    {
+      "language": "zh",
+      "layout": "ko_dubeolsik",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "自",
+          "chain": [],
+          "units": [
+            {
+              "keys": "wk",
+              "at": 45,
+              "reading": "자",
+              "count": 191,
+              "head": [
+                "子",
+                "自",
+                "者",
+                "字"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "自",
+              "choice": 191
+            }
+          ]
+        },
+        {
+          "source": "遠方",
+          "chain": [],
+          "units": [
+            {
+              "keys": "dnjs",
+              "at": 47,
+              "reading": "원",
+              "count": 139,
+              "head": [
+                "元",
+                "原",
+                "遠",
+                "園"
+              ],
+              "index": 2,
+              "selected": null,
+              "out": "遠",
+              "choice": 139
+            },
+            {
+              "keys": "qkd",
+              "at": 51,
+              "reading": "방",
+              "count": 134,
+              "head": [
+                "方",
+                "放",
+                "防",
+                "房"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "方",
+              "choice": 134
+            }
+          ]
+        },
+        {
+          "source": "來",
+          "chain": [],
+          "units": [
+            {
+              "keys": "fo",
+              "at": 54,
+              "reading": "래",
+              "count": 44,
+              "head": [
+                "來",
+                "萊",
+                "賚",
+                "崍"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "來",
+              "choice": 44
+            }
+          ]
+        }
+      ],
+      "span": [
+        45,
+        56
+      ]
+    },
+    {
+      "language": "zh",
+      "layout": "zh_pinyin",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "不亦樂乎",
+          "chain": [],
+          "units": [
+            {
+              "keys": "bu2",
+              "at": 56,
+              "reading": "ㄅㄨˊ",
+              "count": 2,
+              "head": [
+                "不",
+                "醭"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "不",
+              "choice": 2
+            },
+            {
+              "keys": "yi4",
+              "at": 59,
+              "reading": "ㄧˋ",
+              "count": 215,
+              "head": [
+                "一",
+                "意",
+                "議",
+                "液"
+              ],
+              "index": 12,
+              "selected": null,
+              "out": "亦",
+              "choice": 215
+            },
+            {
+              "keys": "le4",
+              "at": 62,
+              "reading": "ㄌㄜˋ",
+              "count": 31,
+              "head": [
+                "樂",
+                "落",
+                "勒",
+                "垃"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "樂",
+              "choice": 31
+            },
+            {
+              "keys": "hu1",
+              "at": 65,
+              "reading": "ㄏㄨ",
+              "count": 46,
+              "head": [
+                "戲",
+                "乎",
+                "呼",
+                "糊"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "乎",
+              "choice": 46
+            }
+          ]
+        }
+      ],
+      "span": [
+        56,
+        68
+      ]
+    }
+  ]
+}

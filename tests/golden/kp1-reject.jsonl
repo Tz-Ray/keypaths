@@ -1,0 +1,28 @@
+{"why": "base64: unused bits 01 in the last character", "kp1": "kp1.AQAujFMFrFIAAQAAAAEAAgcABwAIwvN"}
+{"why": "base64: unused bits 10 in the last character", "kp1": "kp1.AQAujFMFrFIAAQAAAAEAAgcABwAIwvO"}
+{"why": "base64: unused bits 11 in the last character", "kp1": "kp1.AQAujFMFrFIAAQAAAAEAAgcABwAIwvP"}
+{"why": "base64: padding character", "kp1": "kp1.AQAujFMFrFIAAQAAAAEAAgcABwAIwvM="}
+{"why": "prefix is case-sensitive", "kp1": "KP1.AQAujFMFrFIAAQAAAAEAAgcABwAIwvM"}
+{"why": "decoded length < 4", "kp1": "kp1.AAAA"}
+{"why": "check mismatch", "kp1": "kp1.AQAujFMFrFIAAQAAAAAAAgcABwAIwvM"}
+{"why": "format 0x02", "kp1": "kp1.AgAujFMFrFIAAQAAAAEAAgcABwCfmDM"}
+{"why": "version 0 as non-minimal 80 00", "kp1": "kp1.AYAALoxTBaxSAAEAAAABAAIHAAcAA_-m"}
+{"why": "version 2", "kp1": "kp1.AQIujFMFrFIAAQAAAAEAAgcABwA2-LY"}
+{"why": "edition prefix matches no accepted edition", "kp1": "kp1.AQAAAAAAAAAAAQAAAAEAAgcABwC6nvU"}
+{"why": "language ordinal 2^32-1", "kp1": "kp1.AQAujFMFrFL_____DwEAAAABAAIHAAcAxp3E"}
+{"why": "surface ordinal 2^32-1", "kp1": "kp1.AQAujFMFrFIAAf____8PAAABAAIHAAcADLT7"}
+{"why": "flags bit 7", "kp1": "kp1.AQAujFMFrFIAAQAAgAEAAgcABwD2Ezc"}
+{"why": "word tag bit 4", "kp1": "kp1.AQAujFMFrFIAAQAAAAEQAgcABwA9bx8"}
+{"why": "tag bit 3 without records", "kp1": "kp1.AQAujFMFrFIAAQAAAAEIAgcABwBSkgA"}
+{"why": "records form 3", "kp1": "kp1.AQAujFMFrFIAAQAAAAEGAgcABwABAE1YjA"}
+{"why": "translations with N = 0", "kp1": "kp1.AQAujFMFrFIAAQAAAAEEAgcABwAAv6bY"}
+{"why": "tier 4", "kp1": "kp1.AQAujFMFrFIAAQAAAAECAgcABwAEAII0cA"}
+{"why": "hint with invalid UTF-8", "kp1": "kp1.AQAujFMFrFIAAQAAAgH_AQACBwAHAK8YHw"}
+{"why": "homophone_index 0 as 80 00", "kp1": "kp1.AQAujFMFrFIAAQAAAAEAAgeAAAcAVQ7U"}
+{"why": "5th varint byte 0x10", "kp1": "kp1.AQAujFMFrFIAAQAAAAEAAgf_____EAcAU5yG"}
+{"why": "trailing 00 byte", "kp1": "kp1.AQAujFMFrFIAAQAAAAEAAgcABwAAQVJR"}
+{"why": "segment count 2^32-1 exceeds the remaining bytes", "kp1": "kp1.AQFnpAORFpsA_____w_UrUE"}
+{"why": "hint length 2^32-1 exceeds the remaining bytes", "kp1": "kp1.AQFnpAORFpsAAQAAAv____8PXPfC"}
+{"why": "a \"1.0\" key with source language ru fails validate_key", "kp1": "kp1.AQAujFMFrFIFAQAAAAEAAgcABwDDSls"}
+{"why": "homophone_index on a surface with no homophone layer", "kp1": "kp1.AQFnpAORFpsDAQQAAAEAAQcAT8QU"}
+{"why": "a \"1.0\" key with a hop through ko", "kp1": "kp1.AQAujFMFrFIAAQABBAABAAIHAAcASm5x"}

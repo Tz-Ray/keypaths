@@ -1,0 +1,6 @@
+# scripts/check_spoilers.py allowlist (docs/10 §10 M18 "Spoilers").
+# One exempt string per line, as the check reports a leak's match: a CJK
+# run, a word of six or more letters, or a word sequence joined by single
+# spaces (compared after NFC and casefolding). Put a comment above each
+# line saying why it gives nothing away. Blank lines and lines starting
+# with # are ignored.

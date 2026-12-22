@@ -1,0 +1,5 @@
+# Every dependency is pinned exactly.
+pytest==8.4.1
+# build-time only (scripts/build_tables.py bakes wordfreq ordering into
+# tables/); encode/decode/tests never import it
+wordfreq==3.1.1

@@ -1,0 +1,28 @@
+{
+  "format": "trace/1",
+  "source": "zh",
+  "text": "ABC",
+  "ciphertext": "",
+  "leak": [
+    3,
+    3
+  ],
+  "residualBytes": 3,
+  "segments": [
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "literal": "ABC"
+        }
+      ],
+      "span": [
+        0,
+        0
+      ]
+    }
+  ]
+}

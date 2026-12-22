@@ -1,0 +1,314 @@
+{
+  "format": "trace/1",
+  "source": "es",
+  "text": "la luna y el sol de la ciudad",
+  "ciphertext": "sono3gatsu1andthesun2k7s84g4",
+  "leak": [
+    2,
+    29
+  ],
+  "residualBytes": 2,
+  "segments": [
+    {
+      "language": "ja",
+      "layout": "ja_romaji",
+      "selector": "inline",
+      "hops": [
+        "es>en",
+        "en>ja"
+      ],
+      "words": [
+        {
+          "source": "la",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "the",
+              "index": 0,
+              "count": 5
+            },
+            {
+              "lang": "ja",
+              "word": "其の",
+              "index": 1,
+              "count": 6
+            }
+          ],
+          "units": [
+            {
+              "keys": "sono3",
+              "at": 0,
+              "reading": "その",
+              "count": 6,
+              "head": [
+                "園",
+                "苑",
+                "其の",
+                "其"
+              ],
+              "index": null,
+              "selected": 2,
+              "out": "其の",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "luna",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "moon",
+              "index": 0,
+              "count": 1
+            },
+            {
+              "lang": "ja",
+              "word": "月",
+              "index": 0,
+              "count": 7
+            }
+          ],
+          "units": [
+            {
+              "keys": "gatsu1",
+              "at": 5,
+              "reading": "がつ",
+              "count": 2,
+              "head": [
+                "月",
+                "歹"
+              ],
+              "index": null,
+              "selected": 0,
+              "out": "月",
+              "choice": null
+            }
+          ]
+        }
+      ],
+      "span": [
+        0,
+        11
+      ]
+    },
+    {
+      "language": "en",
+      "layout": "en_identity",
+      "selector": "keyed",
+      "hops": [
+        "es>en"
+      ],
+      "words": [
+        {
+          "literal": " "
+        },
+        {
+          "source": "y",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "and",
+              "index": 0,
+              "count": 1
+            }
+          ],
+          "units": [
+            {
+              "keys": "and",
+              "at": 11,
+              "reading": "and",
+              "count": 1,
+              "head": [
+                "and"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "and",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "el",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "the",
+              "index": 1,
+              "count": 5
+            }
+          ],
+          "units": [
+            {
+              "keys": "the",
+              "at": 14,
+              "reading": "the",
+              "count": 1,
+              "head": [
+                "the"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "the",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "sol",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "sun",
+              "index": 0,
+              "count": 1
+            }
+          ],
+          "units": [
+            {
+              "keys": "sun",
+              "at": 17,
+              "reading": "sun",
+              "count": 1,
+              "head": [
+                "sun"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "sun",
+              "choice": null
+            }
+          ]
+        }
+      ],
+      "span": [
+        11,
+        20
+      ]
+    },
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [
+        "es>en",
+        "en>zh"
+      ],
+      "words": [
+        {
+          "literal": " "
+        },
+        {
+          "source": "de",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "of",
+              "index": 0,
+              "count": 1
+            },
+            {
+              "lang": "zh",
+              "word": "的",
+              "index": 0,
+              "count": 11
+            }
+          ],
+          "units": [
+            {
+              "keys": "2k7",
+              "at": 20,
+              "reading": "ㄉㄜ˙",
+              "count": 10,
+              "head": [
+                "地",
+                "的",
+                "得",
+                "底"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "的",
+              "choice": 10
+            }
+          ]
+        },
+        {
+          "source": "la",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "the",
+              "index": 0,
+              "count": 5
+            },
+            {
+              "lang": "zh",
+              "word": "那",
+              "index": 4,
+              "count": 12
+            }
+          ],
+          "units": [
+            {
+              "keys": "s84",
+              "at": 23,
+              "reading": "ㄋㄚˋ",
+              "count": 25,
+              "head": [
+                "內",
+                "那",
+                "納",
+                "娜"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "那",
+              "choice": 25
+            }
+          ]
+        },
+        {
+          "source": "ciudad",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "city",
+              "index": 0,
+              "count": 2
+            },
+            {
+              "lang": "zh",
+              "word": "市",
+              "index": 1,
+              "count": 5
+            }
+          ],
+          "units": [
+            {
+              "keys": "g4",
+              "at": 26,
+              "reading": "ㄕˋ",
+              "count": 100,
+              "head": [
+                "是",
+                "市",
+                "事",
+                "試"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "市",
+              "choice": 100
+            }
+          ]
+        }
+      ],
+      "span": [
+        20,
+        28
+      ]
+    }
+  ]
+}

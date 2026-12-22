@@ -1,0 +1,276 @@
+{
+  "_comment": "APPEND-ONLY golden vectors for the zh_cangjie and zh_quick surfaces, from docs/10 §4.1-§4.2 (M13). If a test against these fails, the code is wrong, not this file. Each vector is a hop-free zh message encoded with default options on each layout: its ciphertext, unit lens, homophone_index values (the candidate index on a shape layer) and the candidate-set size of each unit's code; a null field is one the spec does not print, and `candidates` is a unit's full list where the spec prints it. `unit_parses` are the unit-boundary parse counts of each text's ciphertext (scripts/analysis.py unit_parses). `compatibility_ideographs` are the four (code, index) pairs that never re-encode to themselves through encode (which applies NFC): each character's pair and the pair of its NFC twin.",
+  "vectors": [
+    {
+      "plaintext": "明",
+      "zh_cangjie": {
+        "ciphertext": "ab",
+        "unit_lens": [2],
+        "homophone_indices": [0],
+        "set_sizes": [1]
+      },
+      "zh_quick": {
+        "ciphertext": "ab",
+        "unit_lens": [2],
+        "homophone_indices": [0],
+        "set_sizes": [14]
+      }
+    },
+    {
+      "plaintext": "你好",
+      "zh_cangjie": {
+        "ciphertext": "onfvnd",
+        "unit_lens": [3, 3],
+        "homophone_indices": [0, 0],
+        "set_sizes": [1, 1]
+      },
+      "zh_quick": {
+        "ciphertext": "ofvd",
+        "unit_lens": [2, 2],
+        "homophone_indices": [0, 1],
+        "set_sizes": [62, 53]
+      }
+    },
+    {
+      "plaintext": "中國",
+      "zh_cangjie": {
+        "ciphertext": "lwirm",
+        "unit_lens": [1, 4],
+        "homophone_indices": [0, 0],
+        "set_sizes": [1, 2]
+      },
+      "zh_quick": {
+        "ciphertext": "lwm",
+        "unit_lens": [1, 2],
+        "homophone_indices": [0, 0],
+        "set_sizes": [1, 13]
+      }
+    },
+    {
+      "plaintext": "我愛你",
+      "zh_cangjie": {
+        "ciphertext": "hqibbpeonf",
+        "unit_lens": [3, 4, 3],
+        "homophone_indices": [0, 0, 0],
+        "set_sizes": null
+      },
+      "zh_quick": {
+        "ciphertext": "hibeof",
+        "unit_lens": [2, 2, 2],
+        "homophone_indices": [0, 2, 0],
+        "set_sizes": [81, 47, 62]
+      }
+    },
+    {
+      "plaintext": "森林",
+      "zh_cangjie": {
+        "ciphertext": "ddddd",
+        "unit_lens": [3, 2],
+        "homophone_indices": [0, 0],
+        "set_sizes": null
+      },
+      "zh_quick": {
+        "ciphertext": "dddd",
+        "unit_lens": [2, 2],
+        "homophone_indices": [3, 0],
+        "set_sizes": [52, 52]
+      }
+    },
+    {
+      "plaintext": "日",
+      "zh_cangjie": {
+        "ciphertext": "a",
+        "unit_lens": [1],
+        "homophone_indices": [0],
+        "set_sizes": [2]
+      },
+      "zh_quick": {
+        "ciphertext": "a",
+        "unit_lens": [1],
+        "homophone_indices": [0],
+        "set_sizes": [2]
+      }
+    },
+    {
+      "plaintext": "曰",
+      "zh_cangjie": {
+        "ciphertext": "a",
+        "unit_lens": [1],
+        "homophone_indices": [1],
+        "set_sizes": [2]
+      },
+      "zh_quick": {
+        "ciphertext": "a",
+        "unit_lens": [1],
+        "homophone_indices": [1],
+        "set_sizes": [2]
+      }
+    },
+    {
+      "plaintext": "大",
+      "zh_cangjie": {
+        "ciphertext": "k",
+        "unit_lens": [1],
+        "homophone_indices": [0],
+        "set_sizes": [3],
+        "candidates": [
+          ["大", "乂", "㐅"]
+        ]
+      },
+      "zh_quick": {
+        "ciphertext": "k",
+        "unit_lens": [1],
+        "homophone_indices": [0],
+        "set_sizes": [3],
+        "candidates": [
+          ["大", "乂", "㐅"]
+        ]
+      }
+    },
+    {
+      "plaintext": "龍",
+      "zh_cangjie": {
+        "ciphertext": "ybysp",
+        "unit_lens": [5],
+        "homophone_indices": [0],
+        "set_sizes": [2],
+        "candidates": [
+          ["龍", "㡣"]
+        ]
+      },
+      "zh_quick": {
+        "ciphertext": "yp",
+        "unit_lens": [2],
+        "homophone_indices": [3],
+        "set_sizes": [46]
+      }
+    },
+    {
+      "plaintext": "歡迎家",
+      "zh_cangjie": {
+        "ciphertext": "tgnoyhvljmso",
+        "unit_lens": [4, 4, 4],
+        "homophone_indices": [0, 0, 0],
+        "set_sizes": [3, 1, 1]
+      },
+      "zh_quick": {
+        "ciphertext": "toyljo",
+        "unit_lens": [2, 2, 2],
+        "homophone_indices": [0, 4, 0],
+        "set_sizes": [59, 38, 29]
+      }
+    },
+    {
+      "plaintext": "倉頡",
+      "zh_cangjie": {
+        "ciphertext": "oiargrmbc",
+        "unit_lens": [4, 5],
+        "homophone_indices": [0, 0],
+        "set_sizes": null
+      },
+      "zh_quick": {
+        "ciphertext": "orgc",
+        "unit_lens": [2, 2],
+        "homophone_indices": [15, 7],
+        "set_sizes": [74, 31]
+      }
+    },
+    {
+      "plaintext": "植物學",
+      "zh_cangjie": {
+        "ciphertext": "djbmhqphhhbnd",
+        "unit_lens": [4, 5, 4],
+        "homophone_indices": [0, 0, 0],
+        "set_sizes": null
+      },
+      "zh_quick": {
+        "ciphertext": "dmhhhd",
+        "unit_lens": [2, 2, 2],
+        "homophone_indices": [4, 1, 0],
+        "set_sizes": [43, 36, 61]
+      }
+    },
+    {
+      "plaintext": "謝謝",
+      "zh_cangjie": {
+        "ciphertext": "yrhhiyrhhi",
+        "unit_lens": [5, 5],
+        "homophone_indices": [0, 0],
+        "set_sizes": null
+      },
+      "zh_quick": {
+        "ciphertext": "yiyi",
+        "unit_lens": [2, 2],
+        "homophone_indices": [3, 3],
+        "set_sizes": [62, 62]
+      }
+    },
+    {
+      "plaintext": "學而時習之",
+      "zh_cangjie": {
+        "ciphertext": "hbndmbllagdismhaino",
+        "unit_lens": [4, 4, 4, 4, 3],
+        "homophone_indices": null,
+        "set_sizes": null
+      },
+      "zh_quick": {
+        "ciphertext": "hdmlaisaio",
+        "unit_lens": [2, 2, 2, 2, 2],
+        "homophone_indices": null,
+        "set_sizes": null
+      }
+    }
+  ],
+  "unit_parses": [
+    {
+      "plaintext": "你好",
+      "zh_cangjie": 12,
+      "zh_quick": 5
+    },
+    {
+      "plaintext": "歡迎家",
+      "zh_cangjie": 180,
+      "zh_quick": 13
+    },
+    {
+      "plaintext": "學而時習之",
+      "zh_cangjie": 3366,
+      "zh_quick": 89
+    },
+    {
+      "plaintext": "倉頡輸入法",
+      "zh_cangjie": 7931,
+      "zh_quick": 89
+    }
+  ],
+  "compatibility_ideographs": [
+    {
+      "char": "\ufa0c",
+      "nfc": "兀",
+      "zh_cangjie": {
+        "code": "mu",
+        "index": 1,
+        "nfc_index": 0
+      },
+      "zh_quick": {
+        "code": "mu",
+        "index": 41,
+        "nfc_index": 18
+      }
+    },
+    {
+      "char": "\ufa0d",
+      "nfc": "嗀",
+      "zh_cangjie": {
+        "code": "grhne",
+        "index": 0,
+        "nfc_index": 1
+      },
+      "zh_quick": {
+        "code": "ge",
+        "index": 29,
+        "nfc_index": 31
+      }
+    }
+  ]
+}

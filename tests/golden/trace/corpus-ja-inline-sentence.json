@@ -1,0 +1,142 @@
+{
+  "format": "trace/1",
+  "source": "ja",
+  "text": "東京は日本の首都です",
+  "ciphertext": "toukyou1hajipponn1noshuto1desu",
+  "leak": [
+    0,
+    10
+  ],
+  "residualBytes": 0,
+  "segments": [
+    {
+      "language": "ja",
+      "layout": "ja_romaji",
+      "selector": "inline",
+      "hops": [],
+      "words": [
+        {
+          "source": "東京",
+          "chain": [],
+          "units": [
+            {
+              "keys": "toukyou1",
+              "at": 0,
+              "reading": "とうきょう",
+              "count": 2,
+              "head": [
+                "東京",
+                "東教"
+              ],
+              "index": null,
+              "selected": 0,
+              "out": "東京",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "は",
+          "chain": [],
+          "units": [
+            {
+              "keys": "ha",
+              "at": 8,
+              "reading": "は",
+              "count": 1,
+              "head": [
+                "は"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "は",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "日本",
+          "chain": [],
+          "units": [
+            {
+              "keys": "jipponn1",
+              "at": 10,
+              "reading": "じっぽん",
+              "count": 1,
+              "head": [
+                "日本"
+              ],
+              "index": null,
+              "selected": 0,
+              "out": "日本",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "の",
+          "chain": [],
+          "units": [
+            {
+              "keys": "no",
+              "at": 18,
+              "reading": "の",
+              "count": 1,
+              "head": [
+                "の"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "の",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "首都",
+          "chain": [],
+          "units": [
+            {
+              "keys": "shuto1",
+              "at": 20,
+              "reading": "しゅと",
+              "count": 3,
+              "head": [
+                "首都",
+                "首途",
+                "酒徒"
+              ],
+              "index": null,
+              "selected": 0,
+              "out": "首都",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "です",
+          "chain": [],
+          "units": [
+            {
+              "keys": "desu",
+              "at": 26,
+              "reading": "です",
+              "count": 1,
+              "head": [
+                "です"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "です",
+              "choice": null
+            }
+          ]
+        }
+      ],
+      "span": [
+        0,
+        30
+      ]
+    }
+  ]
+}

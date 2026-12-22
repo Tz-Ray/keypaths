@@ -1,0 +1,238 @@
+{
+  "format": "trace/1",
+  "source": "es",
+  "text": "el viejo hombre y el mar",
+  "ciphertext": "s84tp6c04-6s84c93",
+  "leak": [
+    0,
+    24
+  ],
+  "residualBytes": 0,
+  "segments": [
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [
+        "es>en",
+        "en>zh"
+      ],
+      "words": [
+        {
+          "source": "el",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "the",
+              "index": 1,
+              "count": 5
+            },
+            {
+              "lang": "zh",
+              "word": "那",
+              "index": 4,
+              "count": 12
+            }
+          ],
+          "units": [
+            {
+              "keys": "s84",
+              "at": 0,
+              "reading": "ㄋㄚˋ",
+              "count": 25,
+              "head": [
+                "內",
+                "那",
+                "納",
+                "娜"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "那",
+              "choice": 25
+            }
+          ]
+        },
+        {
+          "source": "viejo",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "old",
+              "index": 0,
+              "count": 2
+            },
+            {
+              "lang": "zh",
+              "word": "陳",
+              "index": 10,
+              "count": 12
+            }
+          ],
+          "units": [
+            {
+              "keys": "tp6",
+              "at": 3,
+              "reading": "ㄔㄣˊ",
+              "count": 49,
+              "head": [
+                "陳",
+                "橙",
+                "沈",
+                "晨"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "陳",
+              "choice": 49
+            }
+          ]
+        },
+        {
+          "source": "hombre",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "man",
+              "index": 0,
+              "count": 1
+            },
+            {
+              "lang": "zh",
+              "word": "漢",
+              "index": 3,
+              "count": 4
+            }
+          ],
+          "units": [
+            {
+              "keys": "c04",
+              "at": 6,
+              "reading": "ㄏㄢˋ",
+              "count": 61,
+              "head": [
+                "和",
+                "感",
+                "含",
+                "漢"
+              ],
+              "index": 3,
+              "selected": null,
+              "out": "漢",
+              "choice": 61
+            }
+          ]
+        },
+        {
+          "source": "y",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "and",
+              "index": 0,
+              "count": 1
+            },
+            {
+              "lang": "zh",
+              "word": "而",
+              "index": 0,
+              "count": 8
+            }
+          ],
+          "units": [
+            {
+              "keys": "-6",
+              "at": 9,
+              "reading": "ㄦˊ",
+              "count": 28,
+              "head": [
+                "而",
+                "兒",
+                "陑",
+                "洏"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "而",
+              "choice": 28
+            }
+          ]
+        },
+        {
+          "source": "el",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "the",
+              "index": 1,
+              "count": 5
+            },
+            {
+              "lang": "zh",
+              "word": "那",
+              "index": 4,
+              "count": 12
+            }
+          ],
+          "units": [
+            {
+              "keys": "s84",
+              "at": 11,
+              "reading": "ㄋㄚˋ",
+              "count": 25,
+              "head": [
+                "內",
+                "那",
+                "納",
+                "娜"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "那",
+              "choice": 25
+            }
+          ]
+        },
+        {
+          "source": "mar",
+          "chain": [
+            {
+              "lang": "en",
+              "word": "sea",
+              "index": 0,
+              "count": 1
+            },
+            {
+              "lang": "zh",
+              "word": "海",
+              "index": 2,
+              "count": 5
+            }
+          ],
+          "units": [
+            {
+              "keys": "c93",
+              "at": 14,
+              "reading": "ㄏㄞˇ",
+              "count": 6,
+              "head": [
+                "海",
+                "嗨",
+                "醯",
+                "醢"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "海",
+              "choice": 6
+            }
+          ]
+        }
+      ],
+      "span": [
+        0,
+        17
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "format": "trace/1",
+  "source": "en",
+  "text": "hello there my old friend and the sea",
+  "ciphertext": "hellos84xu3ji3chuukokouyuuylamar",
+  "leak": [
+    5,
+    37
+  ],
+  "residualBytes": 5,
+  "segments": [
+    {
+      "language": "en",
+      "layout": "en_identity",
+      "selector": "keyed",
+      "hops": [],
+      "words": [
+        {
+          "source": "hello",
+          "chain": [],
+          "units": [
+            {
+              "keys": "hello",
+              "at": 0,
+              "reading": "hello",
+              "count": 1,
+              "head": [
+                "hello"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "hello",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "literal": " "
+        }
+      ],
+      "span": [
+        0,
+        5
+      ]
+    },
+    {
+      "language": "zh",
+      "layout": "zh_daqian",
+      "selector": "keyed",
+      "hops": [
+        "en>zh"
+      ],
+      "words": [
+        {
+          "source": "there my ",
+          "chain": [],
+          "units": [
+            {
+              "keys": "s84",
+              "at": 5,
+              "reading": "ㄋㄚˋ",
+              "count": 25,
+              "head": [
+                "內",
+                "那",
+                "納",
+                "娜"
+              ],
+              "index": 1,
+              "selected": null,
+              "out": "那",
+              "choice": 25
+            },
+            {
+              "keys": "xu3",
+              "at": 8,
+              "reading": "ㄌㄧˇ",
+              "count": 30,
+              "head": [
+                "理",
+                "里",
+                "裡",
+                "禮"
+              ],
+              "index": 2,
+              "selected": null,
+              "out": "裡",
+              "choice": 30
+            },
+            {
+              "keys": "ji3",
+              "at": 11,
+              "reading": "ㄨㄛˇ",
+              "count": 4,
+              "head": [
+                "我",
+                "捰",
+                "婐",
+                "婑"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "我",
+              "choice": 4
+            }
+          ],
+          "tier2": {
+            "engine": "mockmt-1",
+            "back": "there i",
+            "patch": [
+              [
+                6,
+                7,
+                "my "
+              ]
+            ]
+          }
+        }
+      ],
+      "span": [
+        5,
+        14
+      ]
+    },
+    {
+      "language": "ja",
+      "layout": "ja_romaji",
+      "selector": "keyed",
+      "hops": [
+        "en>ja"
+      ],
+      "words": [
+        {
+          "source": "old",
+          "chain": [
+            {
+              "lang": "ja",
+              "word": "中古",
+              "index": 2,
+              "count": 4
+            }
+          ],
+          "units": [
+            {
+              "keys": "chuuko",
+              "at": 14,
+              "reading": "ちゅうこ",
+              "count": 2,
+              "head": [
+                "中古",
+                "中戸"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "中古",
+              "choice": 3
+            }
+          ]
+        },
+        {
+          "source": "friend",
+          "chain": [
+            {
+              "lang": "ja",
+              "word": "交友",
+              "index": 0,
+              "count": 5
+            }
+          ],
+          "units": [
+            {
+              "keys": "kouyuu",
+              "at": 20,
+              "reading": "こうゆう",
+              "count": 5,
+              "head": [
+                "交友",
+                "交遊",
+                "公有",
+                "校友"
+              ],
+              "index": 0,
+              "selected": null,
+              "out": "交友",
+              "choice": 6
+            }
+          ]
+        },
+        {
+          "literal": " "
+        }
+      ],
+      "span": [
+        14,
+        26
+      ],
+      "hint": "nihongo"
+    },
+    {
+      "language": "es",
+      "layout": "es_accent",
+      "selector": "keyed",
+      "hops": [
+        "en>es"
+      ],
+      "words": [
+        {
+          "source": "and",
+          "chain": [
+            {
+              "lang": "es",
+              "word": "y",
+              "index": 0,
+              "count": 1
+            }
+          ],
+          "units": [
+            {
+              "keys": "y",
+              "at": 26,
+              "reading": "y",
+              "count": 1,
+              "head": [
+                "y"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "y",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "the",
+          "chain": [
+            {
+              "lang": "es",
+              "word": "la",
+              "index": 0,
+              "count": 1
+            }
+          ],
+          "units": [
+            {
+              "keys": "la",
+              "at": 27,
+              "reading": "la",
+              "count": 1,
+              "head": [
+                "la"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "la",
+              "choice": null
+            }
+          ]
+        },
+        {
+          "source": "sea",
+          "chain": [
+            {
+              "lang": "es",
+              "word": "mar",
+              "index": 0,
+              "count": 1
+            }
+          ],
+          "units": [
+            {
+              "keys": "mar",
+              "at": 29,
+              "reading": "mar",
+              "count": 1,
+              "head": [
+                "mar"
+              ],
+              "index": null,
+              "selected": null,
+              "out": "mar",
+              "choice": null
+            }
+          ]
+        }
+      ],
+      "span": [
+        26,
+        32
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "_comment": "APPEND-ONLY golden vectors from docs/06 §9 (verified pre-build, cross-checked against Apple's Zhuyin documentation). If a test against these fails, the code is wrong, not this file.",
+  "vectors": [
+    {
+      "plaintext": "你好",
+      "readings": ["ㄋㄧˇ", "ㄏㄠˇ"],
+      "ciphertext": "su3cl3",
+      "unit_lens": [3, 3]
+    },
+    {
+      "plaintext": "植物學",
+      "readings": ["ㄓˊ", "ㄨˋ", "ㄒㄩㄝˊ"],
+      "ciphertext": "56j4vm,6",
+      "unit_lens": [2, 2, 4]
+    },
+    {
+      "plaintext": "無所不能",
+      "readings": ["ㄨˊ", "ㄙㄨㄛˇ", "ㄅㄨˋ", "ㄋㄥˊ"],
+      "ciphertext": "j6nji31j4s/6",
+      "unit_lens": [2, 4, 3, 3]
+    }
+  ]
+}
